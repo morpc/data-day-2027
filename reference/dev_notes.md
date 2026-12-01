@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-01 12:30 — Site: link-preview image
+- Added a 1200x630 Open Graph card (docs/assets/og-image.png), so shared links on LinkedIn, Teams, Slack, etc. show an image. Uses the hero trend mark, theme, date, and venue. Stopgap until a save-the-date graphic exists.
+- Card source is Design/og-image/og-image.html; the re-render command is in its header comment.
+- Every page that already had OG tags now also has og:url, og:image, and twitter:card. The 2025/2026 agenda archive pages are left out on purpose: they're unlisted, and a 2027 card would mislabel them.
+
 ## 2026-12-01 11:43 — README: CFP closed, screening started
 - Checked off closing the CFP (26 proposals) and added a "retire CFP website content" item (PR #77).
 - Noted the screening columns in the local, git-ignored proposals CSV under "Vet and select sessions."
