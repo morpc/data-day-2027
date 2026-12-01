@@ -91,7 +91,7 @@ exact dates as the cycle progresses.
   - [x] Update/finalize the call for session proposals _(Sep 2026)_ — [CFP on letterhead](Breakouts/CFP/cfp-2027-letterhead.pdf); due Nov 30, 2026
   - [x] Convert the CFP to an online form _(Oct 2026)_ — [submission form](https://forms.cloud.microsoft/r/p5reURxZpZ)
   - [x] Design the CFP promotion slide _(Oct 2026)_ — [slide](Champions/Engagements/CFP/graphics/cfp-slide-1920x1080.png)
-  - [x] Update the CFP website section _(Oct 2026)_ — [Breakouts page](docs/breakouts.html)
+  - [x] Update the CFP website section _(Oct 2026)_ — Breakouts page (retired Dec 2026 after the CFP closed)
 - [ ] Launch and promote the CFP
   - [ ] Email the CFP to the list _(Oct–Nov 2026)_
     - [x] RIDG — [broad email](Breakouts/CFP/cfp-recruitment-email.md) _(Nov 2026)_
