@@ -1,45 +1,64 @@
 <!DOCTYPE html>
 <!-- Source for docs/assets/og-image.png, the 1200x630 link-preview card (Open Graph).
-     Re-render: google-chrome --headless --hide-scrollbars --window-size=1200,630 \
+     The homepage hero minus the description (lede) and buttons (not clickable in an image), using the site's own stylesheet.
+     If the hero changes, re-copy its markup here, then re-render:
+     google-chrome --headless --hide-scrollbars --virtual-time-budget=5000 --window-size=1200,630 \
        --screenshot=docs/assets/og-image.png Design/og-image/og-image.html -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=block" rel="stylesheet">
-<style>
-  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body {
-    background: #073451; color: #F2F4F6; font-family: Figtree, sans-serif;
-    display: grid; grid-template-columns: 280px 1fr; align-items: center;
-    padding: 0 60px 0 70px; box-sizing: border-box; gap: 60px;
-  }
-  .mark { width: 280px; height: 280px; color: #F2F4F6; }
-  .eyebrow { font-size: 24px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #85D5D0; margin: 0 0 18px; }
-  h1 { font-size: 76px; font-weight: 800; line-height: 1; margin: 0 0 18px; color: #fff; }
-  .sub { font-size: 27px; font-weight: 500; line-height: 1.3; margin: 0 0 40px; color: #BFCAD2; }
-  .facts { font-size: 27px; font-weight: 700; line-height: 1.45; margin: 0 0 44px; }
-  .facts span { color: #BFCAD2; font-weight: 500; }
-  .logo { height: 52px; display: block; }
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../docs/styles.css">
+  <style>
+    /* Fill the 1200x630 card with the hero band, content centered vertically */
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--dd-band); }
+    .hero { height: 630px; box-sizing: border-box; padding-block: 0; border: 0; display: flex; align-items: center; }
+  </style>
 </head>
 <body>
-  <!-- Trend mark, same artwork as the homepage hero -->
-  <svg class="mark" viewBox="165 113 490 490" aria-hidden="true">
-    <path d="M 173.99191,559.10665 H 641.5168" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
-    <path d="m 211.37723,123.12357 v 467.5249" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
-    <circle cx="248.69173" cy="498.01663" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-    <circle cx="348.375" cy="505.53125" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-    <circle cx="407.53125" cy="406.77148" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-    <circle cx="504.25195" cy="427.41211" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-    <circle cx="516.61914" cy="296.58984" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-    <path transform="translate(0.13638047,-0.05627852)" fill="#00A79D" d="M 576.82651 204.18714 A 3.6003599 3.6003599 0 0 0 575.09799 205.31214 L 549.66245 235.31018 A 3.6003599 3.6003599 0 0 0 551.37534 241.08558 L 559.21909 243.43714 C 519.67073 364.08588 444.71797 425.09234 378.71128 456.52893 C 328.57672 480.40621 284.06451 486.94206 264.28354 488.74183 C 266.26284 491.02009 267.46909 493.9852 267.46909 497.21253 C 267.46909 499.28394 266.97063 501.24655 266.09214 502.98987 C 287.35294 500.99257 333.42188 494.04738 384.90268 469.52893 C 453.71797 436.75471 532.23539 372.19244 573.01206 247.56995 L 581.1937 250.02308 A 3.6003599 3.6003599 0 0 0 585.80503 246.17151 L 581.42026 207.23792 A 3.6003599 3.6003599 0 0 0 578.89096 204.1969 A 3.6003599 3.6003599 0 0 0 576.82651 204.18714 z"/>
-  </svg>
-  <div>
-    <p class="eyebrow">5th Annual Data Day</p>
-    <h1>Plotting What's Next</h1>
-    <p class="sub">Five years forward for Central Ohio's data community</p>
-    <p class="facts">Thursday, February 18, 2027<br><span>Columbus State Center for Workforce Development</span></p>
-    <img class="logo" src="../../docs/assets/datadaylogo-white.svg" alt="">
-  </div>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Data Day 2027 &nbsp;·&nbsp; Connecting Central Ohio's Data community</p>
+
+      <div class="hero__lockup">
+      <!-- Trend Mark (Fog axes + Teal arrow) -->
+      <svg class="hero__mark" viewBox="165 113 490 490" role="img" aria-label="Data Day trend mark" style="color:#F2F4F6">
+        <path d="M 173.99191,559.10665 H 641.5168" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
+        <path d="m 211.37723,123.12357 v 467.5249" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
+        <circle cx="248.69173" cy="498.01663" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="348.375" cy="505.53125" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="407.53125" cy="406.77148" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="504.25195" cy="427.41211" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="516.61914" cy="296.58984" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <path transform="translate(0.13638047,-0.05627852)" fill="#00A79D" d="M 576.82651 204.18714 A 3.6003599 3.6003599 0 0 0 575.09799 205.31214 L 549.66245 235.31018 A 3.6003599 3.6003599 0 0 0 551.37534 241.08558 L 559.21909 243.43714 C 519.67073 364.08588 444.71797 425.09234 378.71128 456.52893 C 328.57672 480.40621 284.06451 486.94206 264.28354 488.74183 C 266.26284 491.02009 267.46909 493.9852 267.46909 497.21253 C 267.46909 499.28394 266.97063 501.24655 266.09214 502.98987 C 287.35294 500.99257 333.42188 494.04738 384.90268 469.52893 C 453.71797 436.75471 532.23539 372.19244 573.01206 247.56995 L 581.1937 250.02308 A 3.6003599 3.6003599 0 0 0 585.80503 246.17151 L 581.42026 207.23792 A 3.6003599 3.6003599 0 0 0 578.89096 204.1969 A 3.6003599 3.6003599 0 0 0 576.82651 204.18714 z"/>
+      </svg>
+
+      <h1>Plotting What's Next<span class="sub">Five years forward for Central Ohio's data community</span></h1>
+      </div>
+
+      <ul class="facts">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10H20"/><path d="M8 3.5V7.5"/><path d="M16 3.5V7.5"/><rect x="13.3" y="13" width="3" height="3" rx="0.6" fill="currentColor" stroke="none"/>
+          </svg>
+          Date <span class="num">Thursday, February 18, 2027</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21C12 21 6 15.5 6 10.5C6 6.9 8.9 4 12 4C15.1 4 18 6.9 18 10.5C18 15.5 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2" fill="currentColor" stroke="none"/>
+          </svg>
+          CSCC Center for Workforce Development
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12L15 14"/>
+          </svg>
+          9:00&nbsp;AM&nbsp;–&nbsp;3:45&nbsp;PM
+        </li>
+      </ul>
+    </div>
+  </header>
 </body>
 </html>
