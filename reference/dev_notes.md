@@ -1,7 +1,7 @@
 # Dev Notes
 
 ## 2026-12-01 12:58 — Site: link-preview image matches the hero
-- Rebuilt docs/assets/og-image.png as the homepage hero minus the description (lede), on request. The card source (Design/og-image/og-image.html) now copies the hero markup and loads docs/styles.css, so it renders the hero exactly as the site does.
+- Rebuilt docs/assets/og-image.png as the homepage hero minus the description (lede) and the buttons, on request. Buttons dropped because they look clickable but are not in an image. The card source (Design/og-image/og-image.html) now copies the hero markup and loads docs/styles.css, so it renders the hero exactly as the site does.
 - If the hero changes, re-copy its markup into the card source and re-render.
 
 ## 2026-12-01 12:30 — Site: link-preview image
