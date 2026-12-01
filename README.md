@@ -98,9 +98,10 @@ exact dates as the cycle progresses.
     - [ ] COGUG — [GIS-focused email](Breakouts/CFP/cfp-recruitment-email-cogug.md), sent by Cheri _(Nov 2026)_
   - [x] Promote the CFP — including at the Summit on Sustainability _(Oct 2026; supported by Champions Ask 2)_ — Champions [launch email](Champions/Engagements/CFP/cfp-request-email.md) and [last-call follow-up](Champions/Engagements/CFP/cfp-last-call-email.md) sent
   - [x] Update the website with the CFP _(Oct 2026)_ — Breakouts page, homepage banner and card
+  - [x] Retire the CFP website content _(Dec 1, 2026)_ — banner and homepage card now point to registration; old Breakouts URL redirects to the homepage
 - [ ] Select sessions
-  - [ ] Close the call for session proposals _(Nov 30, 2026)_
-  - [ ] Vet and select sessions _(Dec 2026)_
+  - [x] Close the call for session proposals _(Nov 30, 2026)_ — 26 proposals; responses in git-ignored `Breakouts/Proposals/`
+  - [ ] Vet and select sessions _(Dec 2026)_ — screening columns (past presenter, MORPC tie, location, theme fit, quality, AI likelihood) added to the local proposals CSV
   - [ ] Confirm/notify selected session speakers _(Dec 2026)_
 - [ ] Build the agenda and materials
   - [ ] Finalize the agenda / session schedule _(Jan 2027)_
