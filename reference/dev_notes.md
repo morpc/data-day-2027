@@ -1,5 +1,9 @@
 # Dev Notes
 
+## 2026-12-01 11:43 — README: CFP closed, screening started
+- Checked off closing the CFP (26 proposals) and added a "retire CFP website content" item (PR #77).
+- Noted the screening columns in the local, git-ignored proposals CSV under "Vet and select sessions."
+
 ## 2026-12-01 11:32 — Site: CFP closed, registration call-outs
 - CFP closed Nov 30. Banner's CFP item replaced with "Registration is open" (Eventbrite link) on every page; sponsor item kept. New banner id so visitors who minimized the old one see it.
 - Homepage Get Involved: "Present a session" card replaced with "Register now"; intro line updated.
