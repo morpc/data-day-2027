@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-01 11:32 — Site: CFP closed, registration call-outs
+- CFP closed Nov 30. Banner's CFP item replaced with "Registration is open" (Eventbrite link) on every page; sponsor item kept. New banner id so visitors who minimized the old one see it.
+- Homepage Get Involved: "Present a session" card replaced with "Register now"; intro line updated.
+- Removed docs/breakouts.html, its QR code, and the Breakouts nav link on all pages.
+
 ## 2026-11-23 10:51 — Champions CFP last-call email as a follow-up
 - The launch CFP email had been sent after all; the repo status was out of date. Marked it sent.
 - Reworked cfp-last-call-email.md as a follow-up to everyone who got the launch email: references the earlier ask, thanks those who already helped, same nudge note and last-call post.
