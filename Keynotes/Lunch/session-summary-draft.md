@@ -13,7 +13,7 @@ Alternates:
 
 ## Panelists
 - Amy Klaben, President & CEO, Families Flourish
-- Jason Reece, PhD, City and Regional Planning, The Ohio State University
+- Jason Reece, PhD, Associate Professor, The Ohio State University, Knowlton School
 - Sheri Chaney Jones, Founder & President, Measurement Resources Company
 - Moderator: Robyn Stewart, City Manager, City of Worthington
 
