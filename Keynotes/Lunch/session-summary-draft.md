@@ -3,20 +3,19 @@
 Public-facing copy for the website, brochure and Eventbrite. Field limits follow the 2027 CFP. Not yet reviewed by panelists.
 
 ## Session title (limit: 10 words)
-**Evaluating What's Next: From Proof to Lasting Impact**
+*Does It Work? Will It Last?* Evaluating Community Programs
 
 Alternates:
 - Evaluating What's Next: Sustaining Impact in Community Programs
 - Sustaining Impact in Community Programs: A Case for Data-Driven Evaluation
 - From Proof to Practice: Evaluation That Keeps Programs Working
-- Does It Work? Will It Last? Evaluating Community Programs
 - Plotting What's Next for Program Evaluation
 
 ## Panelists
 - Amy Klaben, President & CEO, Families Flourish
 - Jason Reece, PhD, City and Regional Planning, The Ohio State University
 - Sheri Chaney Jones, Founder & President, Measurement Resources Company
-- Moderator: TBD
+- Moderator: Robyn Stewart, City Manager, City of Worthington
 
 ## Session objectives (limit: 20 words each)
 1. Understand how community-engaged research tests whether a new program achieves its intended outcomes.
