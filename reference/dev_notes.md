@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-03 10:12 — Lunch panel promo slide and social image
+- Added Keynotes/Lunch/graphics/: a 1920x1080 slide and a 1080x1080 social image, HTML sources plus rendered PNGs. Render commands are in each file's header comment.
+- Content: theme, title, one-line hook, four headshots with titles, date and 12:40 PM time, venue, and register call. The slide has a QR code (register-qr.png) to the Eventbrite page; the social image uses "Register at morpc.org/dataday" since a QR code doesn't help in a feed.
+- Reuses the CFP graphics base styles and the site's cropped headshots (docs/assets/keynotes/), so re-crops there carry over on re-render.
+
 ## 2026-12-03 10:06 — Site: Keynotes page with lunch panel (not yet live)
 - Keynotes page is now two sessions: a morning keynote "Coming soon" placeholder and the lunch panel (title, ~50-word description trimmed from the summary draft, four round headshots, moderator labeled). The "What makes a strong keynote" and "Suggest a keynote" sections were removed on request.
 - Hero has a short description plus the date and both keynote times. Times come from Logistics-Venue/program-schedule-draft.md, which is still a working draft.

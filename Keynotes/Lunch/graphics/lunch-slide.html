@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- Lunch panel promo slide (1920x1080). Shares base styles with the CFP graphics.
+     Render from the repo root:
+     google-chrome --headless --hide-scrollbars --virtual-time-budget=5000 --window-size=1920,1080 \
+       --screenshot=Keynotes/Lunch/graphics/lunch-slide-1920x1080.png Keynotes/Lunch/graphics/lunch-slide.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Data Day 2027 Lunch Panel Slide</title>
+<link rel="stylesheet" href="../../../Champions/Engagements/CFP/graphics/graphics.css">
+<style>
+  .canvas { width: 1920px; height: 1080px; padding: 72px 120px; display: flex; flex-direction: column; }
+
+  /* Top row: logo and theme */
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .logo { height: 88px; }
+  .theme { font-size: 28px; text-align: right; }
+
+  /* Session */
+  .eyebrow { font-size: 30px; margin-top: 40px; }
+  .headline { font-size: 96px; margin-top: 12px; }
+  .subtitle { font-size: 52px; font-weight: 700; color: var(--dd-teal-300); margin-top: 12px; }
+  .hook { font-size: 32px; color: var(--dd-fog); margin-top: 20px; }
+
+  /* Panelists */
+  .speakers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; margin-top: 44px; }
+  .speaker { text-align: center; }
+  .speaker img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--dd-teal-500); display: block; margin: 0 auto 16px; }
+  .speaker .name { font-size: 28px; font-weight: 800; }
+  .speaker .role { font-size: 20px; color: var(--dd-navy-300); line-height: 1.3; margin-top: 4px; }
+  .speaker .tag { font-size: 17px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dd-teal-300); margin-top: 6px; }
+
+  /* Bottom row: when/where and register */
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; margin-top: auto; }
+  .deadline { font-size: 36px; padding: 14px 32px; }
+  .details { font-size: 30px; margin-top: 24px; }
+  .register { display: flex; align-items: center; gap: 28px; }
+  .register p { font-size: 30px; font-weight: 700; text-align: right; }
+  .register p span { display: block; color: var(--dd-teal-300); font-size: 34px; }
+  .qr-card { width: 170px; padding: 14px; border-radius: 16px; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="top">
+    <img class="logo" src="../../../docs/assets/datadaylogo-white.svg" alt="Data Day">
+    <p class="theme"><strong>Plotting What's Next</strong><br>Five years forward for Central Ohio's data community</p>
+  </div>
+
+  <p class="eyebrow">Lunch keynote panel</p>
+  <h1 class="headline">Does It Work? Will It Last?</h1>
+  <p class="subtitle">Evaluating Community Programs</p>
+  <p class="hook">How do you know a program works, and how do you keep it working?</p>
+
+  <div class="speakers">
+    <div class="speaker">
+      <img src="../../../docs/assets/keynotes/klaben.jpg" alt="">
+      <div><p class="name">Amy Klaben</p><p class="role">President &amp; CEO, Families Flourish</p></div>
+    </div>
+    <div class="speaker">
+      <img src="../../../docs/assets/keynotes/reece.jpg" alt="">
+      <div><p class="name">Jason Reece, PhD</p><p class="role">Associate Professor, The Ohio State University, Knowlton School</p></div>
+    </div>
+    <div class="speaker">
+      <img src="../../../docs/assets/keynotes/chaney-jones.jpg" alt="">
+      <div><p class="name">Sheri Chaney Jones</p><p class="role">Founder &amp; President, Measurement Resources Company</p></div>
+    </div>
+    <div class="speaker">
+      <img src="../../../docs/assets/keynotes/stewart.jpg" alt="">
+      <div><p class="name">Robyn Stewart</p><p class="role">City Manager, City of Worthington</p><p class="tag">Moderator</p></div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div>
+      <!-- Time from Logistics-Venue/program-schedule-draft.md -->
+      <p class="deadline">Thursday, February 18, 2027 · 12:40 PM</p>
+      <p class="details">Center for Workforce Development, Columbus State Community College</p>
+    </div>
+    <div class="register">
+      <p>Scan to register<span>morpc.org/dataday</span></p>
+      <div class="qr-card"><img src="register-qr.png" alt="QR code for Eventbrite registration"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
