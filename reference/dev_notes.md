@@ -5,7 +5,7 @@
 - Hero has a short description plus the date and both keynote times. Times come from Logistics-Venue/program-schedule-draft.md, which is still a working draft.
 - Headshots are 300px square web copies in docs/assets/keynotes/, hand-cropped from Keynotes/Lunch/Headshots/ so faces match in size and headroom.
 - PR left unmerged: panelists haven't reviewed the copy yet, and merging deploys the site.
-- what-people-say.html "Speak at Data Day" buttons still point to this page, which no longer has a speaking call.
+- what-people-say.html "Speak at Data Day" buttons now email Jordan instead of linking here, since this page no longer has a speaking call.
 
 ## 2026-12-03 10:06 — Lunch panel: Reece title, speaker bios
 - Jason Reece's title updated in the session summary draft. Added Keynotes/speaker-bios.md (Stewart and Klaben so far). Removed the stale Word copy of the summary draft.
