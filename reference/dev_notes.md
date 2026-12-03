@@ -1,5 +1,21 @@
 # Dev Notes
 
+## 2026-12-03 10:12 — Lunch panel promo slide and social image
+- Added Keynotes/Lunch/graphics/: a 1920x1080 slide and a 1080x1080 social image, HTML sources plus rendered PNGs. Render commands are in each file's header comment.
+- Slide mirrors the CFP slide (Champions/Engagements/CFP/artifact/exports/cfp-slide.png): left Fog panel is the registration call-out (date pill, QR card to Eventbrite, day facts, Data Day + MORPC logos); right Dark Blue panel is the panel promo, set like the social square. Divider moved left (820px) to give the panel room.
+- Social image follows the brief's social spec (Dark Blue field, White lockup, White headline, Navy 200 detail), with the homepage hero lockup top right. Uses "Register at morpc.org/dataday" instead of a QR code, since a QR code doesn't help in a feed.
+- Both reuse the site's cropped headshots (docs/assets/keynotes/), so re-crops there carry over on re-render.
+
+## 2026-12-03 10:06 — Site: Keynotes page with lunch panel (not yet live)
+- Keynotes page is now two sessions: a morning keynote "Coming soon" placeholder and the lunch panel (title, ~50-word description trimmed from the summary draft, four round headshots, moderator labeled). The "What makes a strong keynote" and "Suggest a keynote" sections were removed on request.
+- Hero has a short description plus the date and both keynote times. Times come from Logistics-Venue/program-schedule-draft.md, which is still a working draft.
+- Headshots are 300px square web copies in docs/assets/keynotes/, hand-cropped from Keynotes/Lunch/Headshots/ so faces match in size and headroom.
+- PR left unmerged: panelists haven't reviewed the copy yet, and merging deploys the site.
+- what-people-say.html "Speak at Data Day" buttons now email Jordan instead of linking here, since this page no longer has a speaking call.
+
+## 2026-12-03 10:06 — Lunch panel: Reece title, speaker bios
+- Jason Reece's title updated in the session summary draft. Added Keynotes/speaker-bios.md (Stewart and Klaben so far). Removed the stale Word copy of the summary draft.
+
 ## 2026-12-03 09:25 — Lunch panel: moderator, title, headshots
 - Session summary draft: lead title is now "Does It Work? Will It Last?" (formerly an alternate). Moderator is Robyn Stewart, City Manager, City of Worthington.
 - Added panelist and moderator headshots in Keynotes/Lunch/Headshots/. Filenames follow the name spellings in the draft (Klaben, Chaney Jones).
