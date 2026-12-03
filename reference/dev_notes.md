@@ -2,7 +2,7 @@
 
 ## 2026-12-03 10:12 — Lunch panel promo slide and social image
 - Added Keynotes/Lunch/graphics/: a 1920x1080 slide and a 1080x1080 social image, HTML sources plus rendered PNGs. Render commands are in each file's header comment.
-- Slide follows the design brief's slide spec (white field, Teal 500 left bar, Dark Blue title, Slate subtitle, Primary logo bottom right) in the CFP slide's two-panel layout: session promo left, registration right (Fog panel, theme lockup, date, 12:40 PM time, venue, QR code to Eventbrite). The CFP slide itself is dark and predates this check against the brief.
+- Slide mirrors the CFP slide (Champions/Engagements/CFP/artifact/exports/cfp-slide.png): left Fog panel is the registration call-out (date pill, QR card to Eventbrite, day facts, Data Day + MORPC logos); right Dark Blue panel is the panel promo, set like the social square. Divider moved left (820px) to give the panel room.
 - Social image follows the brief's social spec (Dark Blue field, White lockup, White headline, Navy 200 detail), with the homepage hero lockup top right. Uses "Register at morpc.org/dataday" instead of a QR code, since a QR code doesn't help in a feed.
 - Both reuse the site's cropped headshots (docs/assets/keynotes/), so re-crops there carry over on re-render.
 

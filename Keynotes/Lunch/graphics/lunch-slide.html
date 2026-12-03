@@ -1,7 +1,7 @@
 <!doctype html>
-<!-- Lunch panel promo slide (1920x1080). Follows the design brief's slide spec (Design/design-brief.md §7):
-     white field, Teal 500 left bar, Dark Blue title, Slate subtitle, Primary logo bottom right.
-     Two panels: session promo (left) and registration (right, Fog).
+<!-- Lunch panel promo slide (1920x1080). Mirrors the CFP slide (Champions/Engagements/CFP/artifact/exports/cfp-slide.png):
+     left Fog panel = registration call-out with QR card and logos; right Dark Blue panel = the panel promo,
+     set like the social square (lunch-social.html).
      Render from the repo root:
      google-chrome --headless --hide-scrollbars --virtual-time-budget=5000 --window-size=1920,1080 \
        --screenshot=Keynotes/Lunch/graphics/lunch-slide-1920x1080.png Keynotes/Lunch/graphics/lunch-slide.html -->
@@ -14,51 +14,91 @@
 <style>
   /* Tokens from Design/palette.css */
   :root {
-    --navy-500: #073451; --blue-600: #07588B; --teal-500: #00A79D; --teal-600: #007C74;
+    --navy-500: #073451; --navy-200: #BFCAD2; --blue-600: #07588B;
+    --teal-500: #00A79D; --teal-300: #85D5D0;
     --ink: #171C21; --slate: #5F6B75; --fog: #F2F4F6; --mist: #DDE2E7; --white: #FFFFFF;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Figtree", "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: var(--white); overflow: hidden; }
+  body { font-family: "Figtree", "Segoe UI", Helvetica, Arial, sans-serif; overflow: hidden; }
+  .canvas { width: 1920px; height: 1080px; display: flex; }
 
-  .canvas { width: 1920px; height: 1080px; display: flex; position: relative; background: var(--white); }
-  .canvas::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 24px; background: var(--teal-500); }
-
-  .eyebrow { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-600); }
-
-  /* Left: the session */
-  .session { flex: 1; padding: 96px 80px 96px 128px; display: flex; flex-direction: column; justify-content: center; }
-  .headline { font-size: 92px; font-weight: 800; line-height: 1.02; letter-spacing: -0.01em; color: var(--navy-500); margin-top: 18px; }
-  .subtitle { font-size: 46px; font-weight: 700; color: var(--slate); margin-top: 14px; }
-  .hook { font-size: 30px; color: var(--ink); margin-top: 28px; }
-
-  .speakers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 80px; }
-  .speaker { text-align: center; }
-  .speaker img { width: 164px; height: 164px; border-radius: 50%; border: 4px solid var(--teal-500); display: block; margin: 0 auto 16px; }
-  .speaker .name { font-size: 25px; font-weight: 800; color: var(--navy-500); white-space: nowrap; }
-  .speaker .role { font-size: 19px; color: var(--slate); line-height: 1.3; margin-top: 6px; }
-  .speaker .tag { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-600); margin-top: 6px; }
-
-  /* Right: registration */
-  .register { width: 660px; background: var(--fog); border-left: 1px solid var(--mist); padding: 104px 72px 72px 80px; display: flex; flex-direction: column; }
-  .lockup { display: flex; align-items: center; gap: 20px; margin-top: 28px; }
-  .lockup .mark { width: 76px; height: 76px; flex: none; color: var(--navy-500); }
-  .lockup .title { font-size: 38px; white-space: nowrap; font-weight: 800; line-height: 1.05; color: var(--navy-500); }
-  .lockup .sub { font-size: 19px; color: var(--slate); margin-top: 6px; }
-  .when { font-size: 34px; font-weight: 800; color: var(--navy-500); margin-top: 44px; }
-  .time { display: inline-block; align-self: flex-start; font-size: 26px; font-weight: 800; color: var(--ink); background: var(--teal-500); border-radius: 999px; padding: 10px 26px; margin-top: 14px; }
-  .where { font-size: 24px; color: var(--ink); line-height: 1.4; margin-top: 18px; }
-  .scan { display: flex; align-items: center; gap: 28px; margin-top: 40px; }
-  .qr-card { width: 200px; padding: 16px; background: var(--white); border: 1px solid var(--mist); border-radius: 16px; flex: none; }
+  /* ---- Left (Fog): registration ---- */
+  .register { width: 820px; background: var(--fog); color: var(--ink); padding: 96px 80px; display: flex; flex-direction: column; }
+  .register h2 { font-size: 84px; font-weight: 800; line-height: 1.05; letter-spacing: -0.01em; color: var(--navy-500); }
+  .pill { display: inline-block; align-self: flex-start; background: var(--teal-500); color: var(--ink); font-weight: 700; border-radius: 999px; }
+  .register .pill { font-size: 36px; padding: 16px 32px; margin-top: 36px; }
+  .scan { display: flex; align-items: center; gap: 44px; margin-top: 40px; }
+  .qr-card { width: 290px; flex: none; background: var(--white); border: 2px solid var(--mist); border-radius: 18px; padding: 24px; text-align: center; }
   .qr-card img { display: block; width: 100%; }
-  .scan .cta { font-size: 30px; font-weight: 800; color: var(--navy-500); }
-  .scan .url { font-size: 26px; font-weight: 700; color: var(--blue-600); margin-top: 6px; }
-  .logo { height: 72px; align-self: flex-end; margin-top: auto; }
+  .qr-card .cta { font-size: 26px; font-weight: 800; color: var(--navy-500); margin-top: 14px; }
+  .qr-card .url { font-size: 18px; font-weight: 600; color: var(--blue-600); margin-top: 6px; }
+  .bullets { list-style: none; }
+  .bullets li { position: relative; padding-left: 26px; font-size: 27px; font-weight: 500; color: var(--slate); line-height: 1.3; }
+  .bullets li + li { margin-top: 18px; }
+  .bullets li::before { content: ""; position: absolute; left: 2px; top: 0.45em; width: 11px; height: 11px; border-radius: 50%; background: var(--teal-500); }
+  .logos { margin-top: auto; padding-top: 30px; border-top: 2px solid var(--mist); display: flex; align-items: center; justify-content: space-between; }
+  .logos .dd { height: 88px; }
+  .logos .morpc { height: 88px; }
+
+  /* ---- Right (Dark Blue): the panel, as on the social square ---- */
+  .panel { flex: 1; background: var(--navy-500); color: var(--white); padding: 80px 88px; display: flex; flex-direction: column; }
+  /* Theme lockup, matching the homepage hero: Fog trend mark, Teal 300 title, White subhead */
+  .lockup { display: flex; align-items: center; gap: 18px; align-self: flex-end; }
+  .lockup .mark { width: 68px; height: 68px; flex: none; color: var(--fog); }
+  .lockup .title { font-size: 34px; font-weight: 800; line-height: 1.05; color: var(--teal-300); }
+  .lockup .sub { font-size: 16px; font-weight: 700; margin-top: 6px; }
+  .eyebrow { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-300); margin-top: 36px; }
+  .headline { font-size: 96px; font-weight: 800; line-height: 1.02; letter-spacing: -0.01em; margin-top: 12px; }
+  .subtitle { font-size: 48px; font-weight: 700; color: var(--teal-300); margin-top: 10px; }
+  .hook { font-size: 29px; color: var(--fog); margin-top: 18px; }
+  .speakers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: auto; }
+  .speaker { text-align: center; }
+  .speaker img { width: 164px; height: 164px; border-radius: 50%; border: 4px solid var(--teal-500); display: block; margin: 0 auto 14px; }
+  .speaker .name { font-size: 24px; font-weight: 800; white-space: nowrap; }
+  .speaker .role { font-size: 19px; font-weight: 500; color: var(--navy-200); line-height: 1.3; margin-top: 6px; }
+  .speaker .tag { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-300); margin-top: 6px; }
 </style>
 </head>
 <body>
 <div class="canvas">
-  <section class="session">
-    <p class="eyebrow">Lunch keynote panel</p>
+  <section class="register">
+    <h2>Register for<br>Data Day 2027</h2>
+    <p class="pill">Thursday, February 18, 2027</p>
+    <div class="scan">
+      <div class="qr-card">
+        <img src="register-qr.png" alt="QR code for Eventbrite registration">
+        <p class="cta">Scan to register</p>
+        <p class="url">or visit morpc.org/dataday</p>
+      </div>
+      <ul class="bullets">
+        <li>9:00 AM – 3:45 PM</li>
+        <li>Center for Workforce Development</li>
+        <li>Keynotes, breakouts, and networking</li>
+      </ul>
+    </div>
+    <div class="logos">
+      <img class="dd" src="../../../Design/logo/Primary%20Horizontal%20Logo.svg" alt="Data Day">
+      <img class="morpc" src="../../../docs/assets/morpc-logo.png" alt="MORPC">
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="lockup">
+      <svg class="mark" viewBox="165 113 490 490" role="img" aria-label="Data Day trend mark">
+        <path d="M 173.99191,559.10665 H 641.5168" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
+        <path d="m 211.37723,123.12357 v 467.5249" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
+        <circle cx="248.69173" cy="498.01663" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="348.375" cy="505.53125" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="407.53125" cy="406.77148" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="504.25195" cy="427.41211" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <circle cx="516.61914" cy="296.58984" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
+        <path transform="translate(0.13638047,-0.05627852)" fill="#00A79D" d="M 576.82651 204.18714 A 3.6003599 3.6003599 0 0 0 575.09799 205.31214 L 549.66245 235.31018 A 3.6003599 3.6003599 0 0 0 551.37534 241.08558 L 559.21909 243.43714 C 519.67073 364.08588 444.71797 425.09234 378.71128 456.52893 C 328.57672 480.40621 284.06451 486.94206 264.28354 488.74183 C 266.26284 491.02009 267.46909 493.9852 267.46909 497.21253 C 267.46909 499.28394 266.97063 501.24655 266.09214 502.98987 C 287.35294 500.99257 333.42188 494.04738 384.90268 469.52893 C 453.71797 436.75471 532.23539 372.19244 573.01206 247.56995 L 581.1937 250.02308 A 3.6003599 3.6003599 0 0 0 585.80503 246.17151 L 581.42026 207.23792 A 3.6003599 3.6003599 0 0 0 578.89096 204.1969 A 3.6003599 3.6003599 0 0 0 576.82651 204.18714 z"/>
+      </svg>
+      <div><p class="title">Plotting What's Next</p><p class="sub">Five years forward for<br>Central Ohio's data community</p></div>
+    </div>
+
+    <!-- Time from Logistics-Venue/program-schedule-draft.md -->
+    <p class="eyebrow">Lunch keynote panel · 12:40 PM</p>
     <h1 class="headline">Does It Work?<br>Will It Last?</h1>
     <p class="subtitle">Evaluating Community Programs</p>
     <p class="hook">How do you know a program works, and how do you keep it working?</p>
@@ -81,36 +121,6 @@
         <p class="name">Robyn Stewart</p><p class="role">City Manager, City of Worthington</p><p class="tag">Moderator</p>
       </div>
     </div>
-  </section>
-
-  <section class="register">
-    <p class="eyebrow">Registration open</p>
-    <!-- Theme lockup: homepage hero trend mark, axes in Dark Blue for the light panel -->
-    <div class="lockup">
-      <svg class="mark" viewBox="165 113 490 490" role="img" aria-label="Data Day trend mark">
-        <path d="M 173.99191,559.10665 H 641.5168" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
-        <path d="m 211.37723,123.12357 v 467.5249" fill="none" stroke="currentColor" stroke-width="14.4" stroke-linecap="round"/>
-        <circle cx="248.69173" cy="498.01663" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-        <circle cx="348.375" cy="505.53125" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-        <circle cx="407.53125" cy="406.77148" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-        <circle cx="504.25195" cy="427.41211" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-        <circle cx="516.61914" cy="296.58984" r="9.2476263" fill="none" stroke="currentColor" stroke-width="7.42475"/>
-        <path transform="translate(0.13638047,-0.05627852)" fill="#00A79D" d="M 576.82651 204.18714 A 3.6003599 3.6003599 0 0 0 575.09799 205.31214 L 549.66245 235.31018 A 3.6003599 3.6003599 0 0 0 551.37534 241.08558 L 559.21909 243.43714 C 519.67073 364.08588 444.71797 425.09234 378.71128 456.52893 C 328.57672 480.40621 284.06451 486.94206 264.28354 488.74183 C 266.26284 491.02009 267.46909 493.9852 267.46909 497.21253 C 267.46909 499.28394 266.97063 501.24655 266.09214 502.98987 C 287.35294 500.99257 333.42188 494.04738 384.90268 469.52893 C 453.71797 436.75471 532.23539 372.19244 573.01206 247.56995 L 581.1937 250.02308 A 3.6003599 3.6003599 0 0 0 585.80503 246.17151 L 581.42026 207.23792 A 3.6003599 3.6003599 0 0 0 578.89096 204.1969 A 3.6003599 3.6003599 0 0 0 576.82651 204.18714 z"/>
-      </svg>
-      <div><p class="title">Plotting What's Next</p><p class="sub">Five years forward for<br>Central Ohio's data community</p></div>
-    </div>
-
-    <p class="when">Thursday, February 18, 2027</p>
-    <!-- Time from Logistics-Venue/program-schedule-draft.md -->
-    <p class="time">Lunch panel · 12:40 PM</p>
-    <p class="where">Center for Workforce Development<br>Columbus State Community College</p>
-
-    <div class="scan">
-      <div class="qr-card"><img src="register-qr.png" alt="QR code for Eventbrite registration"></div>
-      <div><p class="cta">Scan to register</p><p class="url">morpc.org/dataday</p></div>
-    </div>
-
-    <img class="logo" src="../../../Design/logo/Primary%20Horizontal%20Logo.svg" alt="Data Day">
   </section>
 </div>
 </body>
