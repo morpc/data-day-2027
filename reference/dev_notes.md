@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-03 09:25 — Lunch panel: moderator, title, headshots
+- Session summary draft: lead title is now "Does It Work? Will It Last?" (formerly an alternate). Moderator is Robyn Stewart, City Manager, City of Worthington.
+- Added panelist and moderator headshots in Keynotes/Lunch/Headshots/. Filenames follow the name spellings in the draft (Klaben, Chaney Jones).
+- Committed the Word version of the summary draft (from Nov 18), which had been left untracked.
+
 ## 2026-12-01 12:58 — Site: link-preview image matches the hero
 - Rebuilt docs/assets/og-image.png as the homepage hero minus the description (lede) and the buttons, on request. Buttons dropped because they look clickable but are not in an image. The card source (Design/og-image/og-image.html) now copies the hero markup and loads docs/styles.css, so it renders the hero exactly as the site does.
 - If the hero changes, re-copy its markup into the card source and re-render.
