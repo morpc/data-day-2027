@@ -1,5 +1,15 @@
 # Dev Notes
 
+## 2026-12-03 10:06 — Site: Keynotes page with lunch panel (not yet live)
+- Keynotes page is now two sessions: a morning keynote "Coming soon" placeholder and the lunch panel (title, ~50-word description trimmed from the summary draft, four round headshots, moderator labeled). The "What makes a strong keynote" and "Suggest a keynote" sections were removed on request.
+- Hero has a short description plus the date and both keynote times. Times come from Logistics-Venue/program-schedule-draft.md, which is still a working draft.
+- Headshots are 300px square web copies in docs/assets/keynotes/, hand-cropped from Keynotes/Lunch/Headshots/ so faces match in size and headroom.
+- PR left unmerged: panelists haven't reviewed the copy yet, and merging deploys the site.
+- what-people-say.html "Speak at Data Day" buttons still point to this page, which no longer has a speaking call.
+
+## 2026-12-03 10:06 — Lunch panel: Reece title, speaker bios
+- Jason Reece's title updated in the session summary draft. Added Keynotes/speaker-bios.md (Stewart and Klaben so far). Removed the stale Word copy of the summary draft.
+
 ## 2026-12-03 09:25 — Lunch panel: moderator, title, headshots
 - Session summary draft: lead title is now "Does It Work? Will It Last?" (formerly an alternate). Moderator is Robyn Stewart, City Manager, City of Worthington.
 - Added panelist and moderator headshots in Keynotes/Lunch/Headshots/. Filenames follow the name spellings in the draft (Klaben, Chaney Jones).
