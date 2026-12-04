@@ -30,7 +30,7 @@ exact dates as the cycle progresses.
 > **Maintenance note:** After every pull request merges, review this schedule and update
 > task status, dates, and checkboxes to reflect what changed.
 >
-> **Last reviewed:** November 5, 2026.
+> **Last reviewed:** December 4, 2026.
 
 ### Meetings & Planning
 - [ ] Hold recurring internal Data Day team meetings
@@ -101,8 +101,8 @@ exact dates as the cycle progresses.
   - [x] Retire the CFP website content _(Dec 1, 2026)_ — banner and homepage card now point to registration; old Breakouts URL redirects to the homepage
 - [ ] Select sessions
   - [x] Close the call for session proposals _(Nov 30, 2026)_ — 26 proposals; responses in git-ignored `Breakouts/Proposals/`
-  - [ ] Vet and select sessions _(Dec 2026)_ — screening columns (past presenter, MORPC tie, location, theme fit, quality, AI likelihood) added to the local proposals CSV
-  - [ ] Confirm/notify selected session speakers _(Dec 2026)_
+  - [x] Vet and select sessions _(Dec 4, 2026)_ — 16 sessions locked (14 from the CFP + 2 invited), 4 alternates, 8 declined; decisions in the local `Breakouts/Proposals/` notes CSV
+  - [ ] Confirm/notify selected session speakers _(Dec 2026)_ — [acceptance email draft](Breakouts/acceptance-email.md); alternate and decline emails wait until alternates are settled
 - [ ] Build the agenda and materials
   - [ ] Finalize the agenda / session schedule _(Jan 2027)_
   - [ ] Update the website with the agenda _(Jan 2027)_
