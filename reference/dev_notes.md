@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-04 16:26 — Breakout selection and acceptance email
+- Selection meeting finalized the program: 16 sessions locked (14 CFP + 2 invited), 4 alternates, 8 declines. Decisions live in the git-ignored proposals notes CSV.
+- Added Breakouts/acceptance-email.md, a merge-field draft for selected presenters. Open items (speaker registration, reply and slide deadlines, facilitator line, invited-presenter opener) are listed in its header and left unresolved.
+- Alternate and decline emails are held until alternates are settled.
+
 ## 2026-12-03 10:12 — Lunch panel promo slide and social image
 - Added Keynotes/Lunch/graphics/: a 1920x1080 slide and a 1080x1080 social image, HTML sources plus rendered PNGs. Render commands are in each file's header comment.
 - Slide mirrors the CFP slide (Champions/Engagements/CFP/artifact/exports/cfp-slide.png): left Fog panel is the registration call-out (date pill, QR card to Eventbrite, day facts, Data Day + MORPC logos); right Dark Blue panel is the panel promo, set like the social square. Divider moved left (820px) to give the panel room.
