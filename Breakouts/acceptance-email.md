@@ -13,7 +13,7 @@
 
 ---
 
-**Subject:** You're on the Data Day 2027 program: please confirm by Friday, December 18
+**Subject:** Your Data Day 2027 breakout has been accepted: please confirm by Friday, December 18
 
 Hello [First name],
 
