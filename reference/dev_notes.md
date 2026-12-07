@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-07 10:00 — READMEs brought current (Dec 7 status)
+- Lunch README: current panelist titles, Robyn Stewart as moderator, final title and hook, and checked off moderator, title, and bios/headshots. Written confirmations and session length stay open.
+- Keynotes/README.md, previously just a heading: added a status table for both plenary slots.
+- Main README timeline: noted that lunch panel bios and headshots are done; the item stays open until the morning keynote is set.
+- Main README: last-reviewed date, lunch panel status under Finalize keynotes, and acceptance emails ready under Confirm/notify speakers (not yet sent). Lunch README timeline gained Dec 3 and Dec 7 entries and a panelist-review open item.
+
 ## 2026-12-07 09:58 — Lunch panel: new Chaney Jones headshot and title
 - Sheri Chaney Jones sent a new photo and bio. Cropped the photo to 300x300 as docs/assets/keynotes/chaney-jones.jpg, which the Keynotes page and both lunch graphics share. The original is in Keynotes/Lunch/Headshots/.
 - Updated her title to "Founder & CEO, SureImpact" (from her bio) on the page, both graphics, and the session summary draft. Re-rendered both PNGs.
