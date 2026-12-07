@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-07 09:58 — Lunch panel: new Chaney Jones headshot and title
+- Sheri Chaney Jones sent a new photo and bio. Cropped the photo to 300x300 as docs/assets/keynotes/chaney-jones.jpg, which the Keynotes page and both lunch graphics share. The original is in Keynotes/Lunch/Headshots/.
+- Updated her title to "Founder & CEO, SureImpact" (from her bio) on the page, both graphics, and the session summary draft. Re-rendered both PNGs.
+- Added her bio to Keynotes/speaker-bios.md.
+
 ## 2026-12-07 09:05 — Breakout acceptance emails
 - Resolved most of the acceptance template's open items: comp code for presenters (code "Speaker"), reply by Dec 18, slides by Feb 5, and a softer day-of line in place of the facilitator promise, since facilitators aren't confirmed.
 - Added a "speakers listed as" line so presenters confirm the roster against what we have.

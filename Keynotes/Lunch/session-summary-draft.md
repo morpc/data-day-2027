@@ -14,7 +14,7 @@ Alternates:
 ## Panelists
 - Amy Klaben, President & CEO, Families Flourish
 - Jason Reece, PhD, Vice Provost and Professor, The Ohio State University
-- Sheri Chaney Jones, Founder & President, Measurement Resources Company
+- Sheri Chaney Jones, Founder & CEO, SureImpact
 - Moderator: Robyn Stewart, City Manager, City of Worthington
 
 ## Session objectives (limit: 20 words each)
