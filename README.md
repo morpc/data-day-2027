@@ -102,7 +102,7 @@ exact dates as the cycle progresses.
 - [ ] Select sessions
   - [x] Close the call for session proposals _(Nov 30, 2026)_ — 26 proposals; responses in git-ignored `Breakouts/Proposals/`
   - [x] Vet and select sessions _(Dec 4, 2026)_ — 16 sessions locked (14 from the CFP + 2 invited), 4 alternates, 8 declined; decisions in the local `Breakouts/Proposals/` notes CSV
-  - [ ] Confirm/notify selected session speakers _(Dec 2026)_ — [acceptance email](Breakouts/acceptance-email.md) finalized and individual emails for the 14 CFP sessions ready to send (Dec 7, 2026); invited presenters (Reece, JR) still need their own emails; alternate and decline emails wait until alternates are settled
+  - [ ] Confirm/notify selected session speakers _(Dec 2026)_ — [acceptance email](Breakouts/acceptance-email.md) finalized and individual emails sent to the 14 CFP sessions (Dec 7, 2026; replies and headshots due Dec 18); invited presenters (Reece, JR) still need their own emails; alternate and decline emails wait until alternates are settled
 - [ ] Build the agenda and materials
   - [ ] Finalize the agenda / session schedule _(Jan 2027)_
   - [ ] Update the website with the agenda _(Jan 2027)_

@@ -1,5 +1,9 @@
 # Dev Notes
 
+## 2026-12-07 11:40 — Acceptance emails sent
+- 14 CFP acceptance emails sent Dec 7 (replies and headshots due Dec 18). Template status and README timeline updated.
+- morpc.org/dataday in the template is now a link; pasted into Outlook as plain text otherwise.
+
 ## 2026-12-07 11:00 — Acceptance email: Dave's review edits
 - Applied Dave's wording edits to the template and all 14 individual emails: subject, "submitting a proposal," "speaker(s) for your session," "reply to this email," "pre-load," registration line, exclamation close.
 - Submitted title and description shown inline under item 3 so presenters can confirm without looking them up.
