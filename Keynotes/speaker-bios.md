@@ -14,3 +14,11 @@ Amy Klaben has had a lifelong commitment and passion for advocating for women, f
 ## Jason Reece, Ph.D. - Vice Provost for Community Engaged Scholarship, Office of Outreach & Engagement, Office of Academic Affairs, Professor, City & Regional Planning, Knowlton School, College of Engineering
 
 Jason Reece is a Professor of city and regional planning at the Knowlton School and Vice Provost for Community Engaged Scholarship in the Office of Academic Affairs. His research seeks to understand the role of planning in fostering a built and social environment which supports a just city and healthy communities. He is a community engaged scholar, collaborating directly with local community leaders in co-creating knowledge that serves our community. His role as Vice Provost focuses on building support systems and relationships to support community engaged scholarship at Ohio State. Working on behalf of the office of academic affairs, he manages Ohio State’s Office of Outreach and Engagement. The Office supports the university's community-engaged scholars and practitioners to foster strong and mutually beneficial community partnerships. His work seeks to support high-impact community-engaged scholarship that carries out Ohio State’s land-grant mission. 
+
+## Sheri Chaney Jones - Founder & CEO, SureImpact
+
+Sheri Chaney Jones is an internationally recognized expert in data-driven decision-making, impact measurement, and organizational performance. For more than 25 years, she has helped nonprofit, foundation, and government leaders use data to solve complex social problems and improve outcomes for people and communities.
+
+Sheri is the Founder and CEO of SureImpact, a technology company transforming how mission-driven organizations collect, analyze, and use data to measure their impact. She also founded Measurement Resources Company, a national research and evaluation firm, in 2008.
+
+An author, entrepreneur, and passionate advocate for using data to drive meaningful change, Sheri is the author of  Impact & Excellence: Data-Driven Strategies for Aligning Mission, Culture, and Performance in Nonprofit and Government Organizations. She holds a master's degree in Industrial and Organizational Psychology from Central Michigan University and a bachelor's degree in Psychology from The Ohio State University.
