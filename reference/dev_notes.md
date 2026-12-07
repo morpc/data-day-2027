@@ -1,5 +1,10 @@
 # Dev Notes
 
+## 2026-12-07 08:45 — Lunch panel: new Reece headshot and title
+- Jason Reece sent a new photo. Cropped it to 300x300 as docs/assets/keynotes/reece.jpg, which the Keynotes page and both lunch graphics share, so they all update together. The original is in Keynotes/Lunch/Headshots/.
+- Updated his title from his new bio to the short form "Vice Provost and Professor, The Ohio State University" on the page, both graphics, and the session summary draft. Re-rendered both PNGs.
+- Added Reece's bio to Keynotes/speaker-bios.md.
+
 ## 2026-12-04 16:26 — Breakout selection and acceptance email
 - Selection meeting finalized the program: 16 sessions locked (14 CFP + 2 invited), 4 alternates, 8 declines. Decisions live in the git-ignored proposals notes CSV.
 - Added Breakouts/acceptance-email.md, a merge-field draft for selected presenters. Open items (speaker registration, reply and slide deadlines, facilitator line, invited-presenter opener) are listed in its header and left unresolved.
