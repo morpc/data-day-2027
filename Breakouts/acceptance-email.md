@@ -19,7 +19,7 @@ Hello [First name],
 
 Thank you for submitting to Data Day 2027. We're pleased to let you know that **[Session title]** has been selected for this year's program.
 
-This year marks the **fifth annual Data Day**, and our theme is *Plotting What's Next: Five years forward for Central Ohio's data community*. Your session is part of a program that reflects the region's growing data community, and we're glad to have you.
+This year marks the fifth annual Data Day, and our theme is *Plotting What's Next: Five years forward for Central Ohio's data community*. We're glad to have you.
 
 - **When:** Thursday, February 18, 2027 (registration 8:30 AM, program 9:00 AM–3:45 PM)
 - **Where:** Center for Workforce Development, Columbus State Community College
@@ -35,11 +35,11 @@ We have your speakers listed as: [Speakers and affiliations]
 **What's next:**
 - **Schedule:** we'll send your time slot in January.
 - **Slides:** due by Friday, February 5, 2027, so we can load them onto the room laptops.
-- **Registration:** registration is free for presenters. Register at morpc.org/dataday with code **Speaker**, and share the code with your co-presenters.
-- **Day of:** we'll share day-of details, including session support, in January.
+- **Registration:** free for presenters. Register at morpc.org/dataday with code **Speaker**, and share the code with your co-presenters.
+- **Day of:** we'll share details, including session support, in January.
 
 Thank you for helping make Data Day a place where Central Ohio's data community learns from one another. We look forward to seeing you in February.
 
-Thank you,
+Best,
 Jordan Inskeep
 Mid-Ohio Regional Planning Commission
