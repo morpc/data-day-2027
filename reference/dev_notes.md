@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-07 11:00 — Acceptance email: Dave's review edits
+- Applied Dave's wording edits to the template and all 14 individual emails: subject, "submitting a proposal," "speaker(s) for your session," "reply to this email," "pre-load," registration line, exclamation close.
+- Submitted title and description shown inline under item 3 so presenters can confirm without looking them up.
+- Folded the "Day of" bullet into Schedule; added headshots (due Dec 18) for C&E's "I'm Speaking" social graphics.
+- Schuessler (Dayton) in-person item now states we can't cover travel. CC Dave and Amanda on every send.
+
 ## 2026-12-07 10:00 — READMEs brought current (Dec 7 status)
 - Lunch README: current panelist titles, Robyn Stewart as moderator, final title and hook, and checked off moderator, title, and bios/headshots. Written confirmations and session length stay open.
 - Keynotes/README.md, previously just a heading: added a status table for both plenary slots.
