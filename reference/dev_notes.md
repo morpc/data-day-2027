@@ -30,6 +30,10 @@
 - Root README "Folder structure" is now a linked folder table.
 - Skipped Archive/ and Breakouts/Proposals/ (git-ignored), Breakouts/Sessions/ (empty), and .claude/ (tooling).
 
+## 2026-12-07 11:43 — Decline email drafted
+- New `Breakouts/decline-email.md` template; 7 individual emails (rows 5, 7, 10, 12, 17, 18, 22) in the git-ignored Proposals folder. Held until alternates are settled.
+- Declined applicants are invited to attend at regular price and to submit for 2028.
+
 ## 2026-12-07 11:40 — Acceptance emails sent
 - 14 CFP acceptance emails sent Dec 7 (replies and headshots due Dec 18). Template status and README timeline updated.
 - morpc.org/dataday in the template is now a link; pasted into Outlook as plain text otherwise.
