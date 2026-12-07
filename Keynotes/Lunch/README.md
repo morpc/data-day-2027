@@ -27,10 +27,13 @@ See [meeting_notes.md](meeting_notes.md) for the segment schedule and draft mode
 ## Timeline
 - **Sep 9, 2026:** Recruitment email sent to all three.
 - **Oct 8, 2026:** Planning meeting; schedule and moderator questions drafted.
+- **Dec 3, 2026:** Title and hook set; panel live on the Keynotes page (before panelist review of the copy); promo slide and social graphic made.
+- **Dec 7, 2026:** New headshots and current titles for Reece and Chaney Jones on the page and graphics; all four bios collected.
 
 ## Open items
 - [x] Moderator: Robyn Stewart
 - [x] Final session title and abstract _(Dec 3, 2026)_
 - [ ] Written confirmation from each panelist
+- [ ] Panelist review of the public copy (page, graphics, session summary)
 - [x] Bios and headshots: bios in [../speaker-bios.md](../speaker-bios.md); web crops in `docs/assets/keynotes/` _(Dec 7, 2026)_
 - [ ] Total session length (presentation + Q&A)
