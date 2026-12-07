@@ -6,10 +6,9 @@
 > **Merge fields:** [First name], [Session title], [Speakers and affiliations].
 > **Timing:** send after selection (Dec 2026). Alternates and declines get separate emails, after alternates are settled.
 >
-> **Decided (Dec 7, 2026):** comp registration code for presenters; reply by Fri, Dec 18, 2026; slides by Fri, Feb 5, 2027; no facilitator promise yet (softer day-of line).
+> **Decided (Dec 7, 2026):** comp registration code for presenters (code: Speaker); reply by Fri, Dec 18, 2026; slides by Fri, Feb 5, 2027; no facilitator promise yet (softer day-of line).
 >
 > **Open before sending:**
-> - The comp code itself ([COMP CODE]).
 > - Invited (non-CFP) presenters need an adjusted opener and a request for title and description.
 
 ---
@@ -36,7 +35,7 @@ We have your speakers listed as: [Speakers and affiliations]
 **What's next:**
 - **Schedule:** we'll send your time slot in January.
 - **Slides:** due by Friday, February 5, 2027, so we can load them onto the room laptops.
-- **Registration:** registration is free for presenters. Register at morpc.org/dataday with code **[COMP CODE]**, and share the code with your co-presenters.
+- **Registration:** registration is free for presenters. Register at morpc.org/dataday with code **Speaker**, and share the code with your co-presenters.
 - **Day of:** we'll share day-of details, including session support, in January.
 
 Thank you for helping make Data Day a place where Central Ohio's data community learns from one another. We look forward to seeing you in February.
