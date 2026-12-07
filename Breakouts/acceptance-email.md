@@ -1,7 +1,7 @@
 # Data Day 2027: Breakout Acceptance Email
 
 > **Audience:** outward. Sent to each selected breakout presenter (16 sessions).
-> **Status:** draft, not yet sent. Individual emails for the 14 CFP sessions are in the git-ignored `Breakouts/Proposals/acceptance-emails.md`.
+> **Status:** sent to the 14 CFP sessions Dec 7, 2026 (CC Dave and Amanda). Individual emails are in the git-ignored `Breakouts/Proposals/acceptance-emails.md`.
 > **Sender:** Jordan Inskeep. CC Dave Dixon and Amanda on every email.
 > **Merge fields:** [First name], [Session title], [Speakers and affiliations], [Session description] (from the submission).
 > **Timing:** send after selection (Dec 2026). Alternates and declines get separate emails, after alternates are settled.
@@ -40,7 +40,7 @@ We have the speaker(s) for your session listed as: [Speakers and affiliations]
 - **Headshots:** please send a headshot for each speaker by Friday, December 18, so we can create "I'm Speaking" graphics for you to share on social media.
 - **Schedule:** we'll send your time slot and day-of details in January.
 - **Slides:** due by Friday, February 5, 2027, so we can pre-load them onto the room laptops.
-- **Registration:** free for presenters. Visit morpc.org/dataday to register with code **Speaker** and share the code with your co-presenters.
+- **Registration:** free for presenters. Visit [morpc.org/dataday](https://morpc.org/dataday) to register with code **Speaker** and share the code with your co-presenters.
 
 Thank you for helping make Data Day a place where Central Ohio's data community learns from one another. We look forward to seeing you in February!
 
