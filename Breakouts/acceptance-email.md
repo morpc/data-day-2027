@@ -28,7 +28,7 @@ This year marks the fifth annual Data Day, and our theme is *Plotting What's Nex
 We have your speakers listed as: [Speakers and affiliations]
 
 **Please reply by Friday, December 18 to:**
-1. Confirm you'll present.
+1. Confirm your team still plans to present this session on February 18.
 2. Confirm your speakers and their affiliations as they should appear in the program.
 3. Confirm, or send edits to, your title and short description for the agenda and brochure.
 
