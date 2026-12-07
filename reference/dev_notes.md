@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-07 09:05 — Breakout acceptance emails
+- Resolved most of the acceptance template's open items: comp code for presenters (code still TBD), reply by Dec 18, slides by Feb 5, and a softer day-of line in place of the facilitator promise, since facilitators aren't confirmed.
+- Added a "speakers listed as" line so presenters confirm the roster against what we have.
+- Generated individual emails for the 14 locked CFP sessions in a git-ignored file under Breakouts/Proposals/ (it contains contact emails). Added per-session asks from the selection notes: in-person confirmation for Schuessler, a fuller description from Sanders.
+- Invited presenters (Reece, JR) are not drafted yet.
+
 ## 2026-12-07 08:49 — Reece bio typo fixes
 - Fixed two typos carried over from the source text of Reece's bio ("in in co-creating", "he manage").
 
