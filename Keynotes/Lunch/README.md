@@ -3,6 +3,7 @@
 Working summary of the Data Day 2027 lunch panel. Internal/staff use only.
 
 ## Concept
+- **Title:** Does It Work? Will It Last? Evaluating Community Programs. Hook: "Follow one program's path from pilot evaluation to sustained impact." Public copy is in [session-summary-draft.md](session-summary-draft.md) and on the Keynotes page.
 - **Working description:** How to build multi-sector collaborative programs for public good, focusing on community-engaged research and data-driven assessment.
 - **Theme tie-in:** *Plotting What's Next*. Highlights collaborative research and community programs with a strong data-centered practice, looking ahead at how data can drive positive change in Central Ohio.
 - **Origin:** Expands on Amy and Sheri's 2026 breakout "Data That Drives Change" (Families Flourish and data-driven community investment), which was well received. Jason added for the engaged-research perspective.
@@ -13,8 +14,9 @@ Working summary of the Data Day 2027 lunch panel. Internal/staff use only.
 | Name | Organization | Panel role |
 |---|---|---|
 | Amy Klaben | Families Flourish | Intro; transition to long-term work |
-| Jason Reece | The Ohio State University | Evaluation design / engaged research |
-| Sheri Chaney Jones | Measurement Resources Company | Evaluation for the long-term run |
+| Jason Reece | The Ohio State University (Vice Provost and Professor) | Evaluation design / engaged research |
+| Sheri Chaney Jones | SureImpact (Founder & CEO) | Evaluation for the long-term run |
+| Robyn Stewart | City of Worthington (City Manager) | Moderator |
 
 MORPC contacts: Jordan Inskeep (lead), Dave Dixon (cc'd on outreach).
 
@@ -27,8 +29,8 @@ See [meeting_notes.md](meeting_notes.md) for the segment schedule and draft mode
 - **Oct 8, 2026:** Planning meeting; schedule and moderator questions drafted.
 
 ## Open items
-- [ ] Moderator
-- [ ] Final session title and abstract
+- [x] Moderator: Robyn Stewart
+- [x] Final session title and abstract _(Dec 3, 2026)_
 - [ ] Written confirmation from each panelist
-- [ ] Bios and headshots
+- [x] Bios and headshots: bios in [../speaker-bios.md](../speaker-bios.md); web crops in `docs/assets/keynotes/` _(Dec 7, 2026)_
 - [ ] Total session length (presentation + Q&A)

@@ -82,7 +82,7 @@ exact dates as the cycle progresses.
 ### Keynotes
 - [ ] Recruit keynotes — active emailing, in-person and initial Zoom meetings _(Sep 2026; supported by Champions Ask 1)_
 - [ ] Finalize keynotes _(mid-Nov 2026)_
-- [ ] Get keynote bios and headshots _(Nov 2026)_
+- [ ] Get keynote bios and headshots _(Nov 2026)_ Lunch panel done Dec 7, 2026; morning keynote TBD.
 - [ ] Communicate final details — confirm topic/session, send panel questions, collect slides _(Jan 2027)_
 
 ### Breakouts
