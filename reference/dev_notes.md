@@ -1,5 +1,14 @@
 # Dev Notes
 
+## 2026-12-07 09:05 — Breakout acceptance emails
+- Resolved most of the acceptance template's open items: comp code for presenters (code "Speaker"), reply by Dec 18, slides by Feb 5, and a softer day-of line in place of the facilitator promise, since facilitators aren't confirmed.
+- Added a "speakers listed as" line so presenters confirm the roster against what we have.
+- Generated individual emails for the 14 locked CFP sessions in a git-ignored file under Breakouts/Proposals/ (it contains contact emails). Added per-session asks from the selection notes: in-person confirmation for Schuessler, a fuller description from Sanders.
+- Invited presenters (Reece, JR) are not drafted yet.
+
+## 2026-12-07 08:49 — Reece bio typo fixes
+- Fixed two typos carried over from the source text of Reece's bio ("in in co-creating", "he manage").
+
 ## 2026-12-07 08:45 — Lunch panel: new Reece headshot and title
 - Jason Reece sent a new photo. Cropped it to 300x300 as docs/assets/keynotes/reece.jpg, which the Keynotes page and both lunch graphics share, so they all update together. The original is in Keynotes/Lunch/Headshots/.
 - Updated his title from his new bio to the short form "Vice Provost and Professor, The Ohio State University" on the page, both graphics, and the session summary draft. Re-rendered both PNGs.
