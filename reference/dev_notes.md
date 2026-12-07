@@ -1,5 +1,8 @@
 # Dev Notes
 
+## 2026-12-07 08:49 — Reece bio typo fixes
+- Fixed two typos carried over from the source text of Reece's bio ("in in co-creating", "he manage").
+
 ## 2026-12-07 08:45 — Lunch panel: new Reece headshot and title
 - Jason Reece sent a new photo. Cropped it to 300x300 as docs/assets/keynotes/reece.jpg, which the Keynotes page and both lunch graphics share, so they all update together. The original is in Keynotes/Lunch/Headshots/.
 - Updated his title from his new bio to the short form "Vice Provost and Professor, The Ohio State University" on the page, both graphics, and the session summary draft. Re-rendered both PNGs.
