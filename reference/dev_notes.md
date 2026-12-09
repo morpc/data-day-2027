@@ -1,7 +1,8 @@
 # Dev Notes
 
 ## 2026-12-09 12:10 — Accepted sessions list
-- Added `Breakouts/Sessions/sessions.csv` with the 16 locked sessions (14 CFP + JR and Jason Reece as placeholders). Timeslot, room, and notes left blank for scheduling.
+- Added `Breakouts/Sessions/sessions.csv` with the 16 locked sessions (14 CFP + 2 invited: JR Diaz-Hernandez in full, Jason Reece as a placeholder). Timeslot, room, and notes left blank for scheduling.
+- JR's invited proposal added to the local `proposals.md` (page 27) and the selection sheet, so the build picks it up like the CFP rows.
 - Git-ignored because it holds submitter emails and the repo is public. Built from the selection sheet and `proposals.md` in `Breakouts/Proposals/`.
 
 ## 2026-12-09 11:53 — Folder READMEs for navigation
