@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-09 15:20 — 2028 project plan refresh
+- Reviewed PROJECT_PLAN.md against the 2027 cycle so far and applied all suggested changes: 16 breakouts and Room 420 as 45-min interactive sessions; paid registration and speaker comp; corrected CFP timing lesson (open ~5 weeks, Oct 26–Nov 30); new lessons (two-wave speaker notices, invited-session fields, description quality, public-repo privacy, registration timing, morning keynote).
+- Data handling and handoff now list every local-only file; folder table mentions READMEs and dev notes.
+- Assets not built yet (Champion tracker, registration promo kit, run-of-show, cheat sheet) marked "build in 2027"; Appendix C gained 22 assets.
+- Agenda prompts now describe the 2027 tag-spreading method and agenda format.
+
 ## 2026-12-09 14:40 — Morning keynote research kept local
 - Candidate research and the scoring tracker (researched Oct 16, 2026) live in a git-ignored `Keynotes/Morning/` folder; the Keynotes README points to it.
 - Kept off the public repo because it scores named people as possible speakers.

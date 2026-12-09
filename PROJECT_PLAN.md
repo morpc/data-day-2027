@@ -2,7 +2,7 @@
 
 > **Audience:** internal / MORPC staff only. Forward plan for the 2028 cycle; dates are
 > proposed targets, not commitments.
-> **Prepared by:** Jordan Inskeep (Data Day 2027 Coordinator). **Drafted:** October 19, 2026.
+> **Prepared by:** Jordan Inskeep (Data Day 2027 Coordinator). **Drafted:** October 19, 2026. **Last reviewed:** December 9, 2026.
 > **Purpose:** give the next Data Day lead everything needed to run Data Day 2028 from
 > kickoff to post-event evaluation.
 
@@ -56,10 +56,10 @@ it and to preview what comes next.
 |---|---|---|
 | Date | Thursday, February 17, 2028 (proposed) | Fri, Apr 30, 2027 |
 | Venue | Center for Workforce Development at Columbus State Community College, if 2027 went well (would be the 4th year) | Fri, May 14, 2027 |
-| Format | Carry forward 2027: 8:30 registration, 9:00–3:45 program, 2 keynotes, Intern Showcase, ~14 breakouts, posters, tabling | Fri, Jun 25, 2027 |
+| Format | Carry forward 2027: 8:30 registration, 9:00–3:45 program, 2 keynotes, Intern Showcase, ~16 breakouts (4 rooms × 4 blocks), posters, tabling | Fri, Jun 25, 2027 |
 | Theme | Open. Lock by late August | Fri, Aug 20, 2027 |
 | Volunteer model | Data Day Champions, year 2 | Fri, May 28, 2027 |
-| Registration | Free vs. paid (carry 2027 decision unless the debrief says otherwise) | Fri, Oct 29, 2027 |
+| Registration | Paid, as in 2027 (decided Nov 12, 2026), unless the debrief says otherwise; presenters get a comp code | Fri, Oct 29, 2027 |
 | Repo and website | New `data-day-2028` repo and site, seeded from 2027 | Fri, Apr 9, 2027 |
 
 ### Goals for 2028
@@ -77,8 +77,9 @@ Set final targets at the April kickoff once 2027 results are in. Starting propos
 
 ### Lessons carried forward from 2027
 
-- **Start the CFP earlier.** In 2027 it slipped about four weeks behind 2026, leaving under
-  three weeks open. Release by Oct 1.
+- **Start the CFP earlier.** In 2027 the form went live Oct 26 and the broad email went out
+  Nov 5, leaving about five weeks open (closed Nov 30) and only days for review before
+  selection on Dec 4. Release by Oct 1.
 - **Keynote outreach needs September, not late October.** Use the Champion suggestion form in
   August and send invitations by late September.
 - **Kits before asks worked; build them all early.** Have every Champion kit drafted by
@@ -86,11 +87,27 @@ Set final targets at the April kickoff once 2027 results are in. Starting propos
 - **Name staff fallbacks at kickoff,** not after asks are running.
 - **Sponsor prep slipped.** Start the prospect list and contact log in June.
 - **Check weekdays on every date.** "Friday, October 31" (a Saturday) went out in 2027.
+- **Notify speakers in two waves.** In 2027, acceptances went out first (Dec 7) and declines
+  waited until alternates were settled. Plan both dates.
+- **Invited sessions need the same fields as CFP sessions.** Set a due date for invited
+  presenters' title, description, tags, and skill level; in 2027 these arrived late.
+- **Ask for usable descriptions.** Several 2027 proposals had one-line descriptions or garbled
+  punctuation that needed cleanup before brochure use. Add minimum word counts and plain-text
+  guidance to the form.
+- **Speaker comp.** Presenters registered with a "Speaker" comp code in 2027. Decide the comp
+  policy when registration opens.
+- **The repo is public.** Before every push, check the diff for names of applicants, speakers,
+  or keynote candidates, not just emails.
+- **Registration opened mid-November in 2027** (promo email Nov 16), later than the Nov 2
+  target here.
+- **Morning keynote** was still unconfirmed in early December 2027; record the outcome here.
+  It reinforces the September outreach lesson above.
 - _Add debrief findings here after Wed, Mar 24, 2027._
 
 ### Roles and owners
 
-Owner codes match `Archive/master_timeline.xlsx`.
+Owner codes match `Archive/master_timeline.xlsx` (the 2026 timeline). The 2027 working
+timeline is the README checklist.
 
 | Code | Who | Owns |
 |---|---|---|
@@ -205,8 +222,8 @@ lunch), so pick for fit and engagement, not profile. Favor local, no-cost speake
 [warm-intro template](Champions/Engagements/Keynotes/keynote-intro-template.md),
 [request](Champions/Engagements/Keynotes/keynote-request-email.md) and
 [reminder](Champions/Engagements/Keynotes/keynote-reminder-email.md) emails, the morning
-candidate research and scoring tracker (`Keynotes/Morning/`), and unused 2027 candidates as a
-head start.
+candidate research and scoring tracker (`Keynotes/Morning/`, local only: hand over directly),
+and unused 2027 candidates as a head start.
 
 **Decisions:** keynote vs. panel at lunch; honorarium budget (if any); how keynotes frame the
 theme.
@@ -247,9 +264,10 @@ theme.
 
 ### Overview
 
-The CFP fills about **14 breakouts** across four blocks, plus the **Intern Showcase**
-(lightning talks at lunch) and **posters**. Formats: 45-min lecture, 45-min panel, 90-min
-hands-on workshop. No tracks: speakers choose up to two public **topic tags** and a skill
+The CFP fills about **16 breakouts** across four blocks (2027: 14 from the CFP plus 2 invited),
+plus the **Intern Showcase** (lightning talks at lunch) and **posters**. Formats: 45-min
+lecture, 45-min panel, 45-min interactive session, and optionally a 90-min hands-on workshop.
+No 90-min workshops were proposed in 2027, so Room 420 ran four 45-min interactive sessions. No tracks: speakers choose up to two public **topic tags** and a skill
 level, and staff capture internal Regional Data Agenda metadata to balance the program.
 Champions **share the CFP and nudge strong presenters** (Ask 2); staff review and select.
 
@@ -277,8 +295,8 @@ committee); whether to give workshops their own call.
 | Mon, Nov 1, 2027 | Reminder email and Champion nudge | Data |
 | Fri, Nov 12, 2027 | CFP closes | Data |
 | Mon, Nov 15–Fri, Dec 3, 2027 | Review and score; balance tags, skill levels, constituencies, formats | Data, RDR |
-| Fri, Dec 10, 2027 | Notify accepted and declined speakers | Data |
-| Fri, Dec 17, 2027 | Acceptances confirmed; backfill from waitlist | Data |
+| Fri, Dec 10, 2027 | Notify accepted speakers; alternates on hold | Data |
+| Fri, Dec 17, 2027 | Acceptances confirmed; settle alternates from the waitlist; send declines | Data |
 | Fri, Jan 7, 2028 | Agenda and rooms final; intern/poster submissions due | Data |
 | Fri, Jan 14, 2028 | Intern Showcase and poster selections; publish agenda | Data, CE |
 | Fri, Jan 21, 2028 | Collect session slide decks | Data |
@@ -299,9 +317,16 @@ committee); whether to give workshops their own call.
 > format, tags, skill level, focus area, pillar, and constituency per proposal. Summarize gaps
 > and overlaps."
 
-> **Prompt (build agenda):** "Place accepted sessions [file] into the program grid. Keep
-> same-tag sessions apart, put panels opposite workshops, and respect room capacity. Show the
-> grid as a table."
+> **Prompt (build agenda):** "Place the sessions in Breakouts/Sessions/sessions.csv into the
+> program grid. Spread topic tags so each block offers a different mix, include an
+> all-audiences session in every block, put interactive formats in Room 420 and broad draws in
+> the Ballroom, and respect room capacity and speaker conflicts. Fill Timeslot and Room in the
+> CSV and show the grid as a table."
+
+> **Prompt (draft agenda):** "Using sessions.csv and the session folders, write
+> Logistics-Venue/agenda-draft.md in the 2027 format: a grid at the top (speaker last names,
+> short title, tags, skill level per cell), then each block by room with title, short
+> description, speakers, and facilitator."
 
 ---
 
@@ -331,7 +356,7 @@ website listing, and an event thank-you (revisit in the debrief).
 [recruitment emails](Champions/Recruitment/),
 [sign-up form spec](Champions/Recruitment/signup-form.md) and
 [live form](https://forms.cloud.microsoft/r/7cFXhbQeMc), [engagement kits](Champions/Engagements/),
-the Champion tracker, and the 2027 Champion survey results.
+the Champion tracker (build in 2027), and the 2027 Champion survey results (after the event).
 
 **Watch-outs:** facilitators were historically MORPC staff, so keep a staff backup in every
 room. The roster contains personal contact data and stays git-ignored.
@@ -435,10 +460,11 @@ events. Registration runs on **Eventbrite** (Events). Three pushes: **open** (No
 **agenda live** (Jan 14), **last call** (Jan 31).
 
 **Reuse from 2027:** [What People Are Saying](Marketing/what-people-are-saying.md) (refresh
-with 2027 survey quotes), the registration promo kit, site banner, past attendee lists in
+with 2027 survey quotes), the registration promo kit (build in 2027), site banner, past attendee lists in
 `Archive/` (personal data, local only).
 
-**Decisions:** free vs. paid; attendance target; new audiences to reach (students, smaller
+**Decisions:** confirm paid registration and price (2027 was paid); speaker and Champion comp;
+attendance target; new audiences to reach (students, smaller
 jurisdictions, organizations new to Data Day).
 
 ### Schedule
@@ -448,7 +474,7 @@ jurisdictions, organizations new to Data Day).
 | Fri, Apr 9, 2027 | Draft 2028 marketing calendar and audience list | Data, CE |
 | Tue, Jun 15, 2027 | Save-the-date website and email | CE, Data |
 | Fri, Aug 27, 2027 | Theme rollout on site and social | CE |
-| Fri, Oct 29, 2027 | Decide free vs. paid; registration email list; registration promo kit | Events, Data, CE |
+| Fri, Oct 29, 2027 | Confirm price and comp codes; registration email list; registration promo kit | Events, Data, CE |
 | Tue, Nov 2, 2027 | Eventbrite live; register button; push 1; Champions Ask 4 | Events, CE |
 | Fri, Jan 14, 2028 | Agenda live; push 2 | CE, Data |
 | Mon, Jan 31, 2028 | Push 3: last call | CE, Data |
@@ -481,13 +507,15 @@ jurisdictions, organizations new to Data Day).
 The 2027 setup at the Center for Workforce Development (official address: The Conference
 Center, 315 Cleveland Avenue, 4th floor, Columbus, OH 43215) used four rooms all day with no
 reconfiguration: the **400 Ballroom** (300, banquet rounds; keynotes, Intern Showcase, lunch,
-ballroom breakouts), **Room 420** (workshops), and **Rooms 412 and 414** (lectures), plus the
+ballroom breakouts), **Room 420** (interactive sessions; planned for workshops), and **Rooms
+412 and 414** (lectures), plus the
 **415 Gallery** for tabling. If the venue repeats, reuse the grid and fix what the 2027
 debrief flags.
 
 **Reuse from 2027:** [venue details and contacts](Logistics-Venue/venue-details.md),
-[program schedule and room grid](Logistics-Venue/program-schedule-draft.md), run-of-show,
-facilitator cheat sheet, signage list, slide templates.
+[program schedule and room grid](Logistics-Venue/program-schedule-draft.md), the draft agenda
+(`Logistics-Venue/agenda-draft.md`, local only), and the run-of-show, facilitator cheat sheet,
+signage list, and slide templates (build in 2027).
 
 **Decisions:** date and venue (first); room plan; catering budget; AV needs.
 
@@ -540,7 +568,7 @@ one-line feedback ask in speaker and sponsor thank-yous.
 response rate (target ≥ 25%), Champion metrics (leads, intros, CFP submissions,
 registrations, roles filled, retention).
 
-**Reuse:** the 2027 survey form (copy and update session lists), the Survey Results sheet in
+**Reuse:** the 2027 survey form (after the event; copy and update session lists), the Survey Results sheet in
 the historical reference workbook.
 
 ### Schedule
@@ -590,18 +618,21 @@ templates listed in Appendix C. Update `CLAUDE.md` quick facts for 2028 first.
 
 | Folder | Contents |
 |---|---|
-| `README.md` | Staff-only notice, overview, status checklist |
+| `README.md` | Staff-only notice, overview, folder map, status checklist |
 | `PROJECT_PLAN.md` | This plan |
 | `CLAUDE.md`, `voice-style.md` | Context and style rules for Claude; read first |
 | `Theme/`, `Design/` | Theme concept, design brief, palette, logo, icons |
-| `Keynotes/` | Candidate research, tracker, panel notes |
-| `Breakouts/` | CFP, tagging model, formats |
+| `Keynotes/` | Lunch panel notes and graphics, speaker bios; morning candidate research (local only) |
+| `Breakouts/` | CFP, tagging model, formats, presenter emails; proposals and sessions (local only) |
 | `Champions/` | Program checklist, recruitment materials, engagement kits |
 | `Sponsors/`, `Registration/`, `Marketing/`, `Logistics-Venue/` | Area materials |
 | `docs/` | Website source (deployed automatically) |
 | `Assets/` | MORPC logos for PDFs |
 | `Archive/` | Past years' data (**git-ignored**; personal data and dollar amounts) |
 | `.claude/skills/create-pdf/` | Branded PDF builder |
+| `reference/dev_notes.md` | Log of repo changes and decisions, newest first |
+
+Every folder has a short README with a table of its key files, for non-technical readers.
 
 **Workflow**
 1. Never commit to `main`. One short topic branch per change (e.g. `cfp-2028-release`).
@@ -611,9 +642,16 @@ templates listed in Appendix C. Update `CLAUDE.md` quick facts for 2028 first.
 5. Rebuild any PDF companion in the same PR:
    `python3 .claude/skills/create-pdf/build_pdf.py path/to/file.md`
 
-**Data handling:** the Champion roster, direct-ask target lists, and everything in `Archive/`
-are git-ignored because they hold names, emails, or sponsorship figures. Keep it that way and
-hand these files over directly.
+**Data handling:** the repo is **public**. These are git-ignored because they hold names,
+emails, sponsorship figures, or unconfirmed decisions about people. Keep it that way and hand
+them over directly:
+- `Archive/` (past years' data)
+- `Champions/Recruitment/` roster and direct-ask target list
+- `Breakouts/Proposals/` (submissions, review sheet, individual emails)
+- `Breakouts/Sessions/` (session list and per-session folders), except its README
+- `Logistics-Venue/agenda-draft.md` (until speakers confirm and declines are sent)
+- `Keynotes/Morning/` (keynote candidate scoring)
+- `Keynotes/Lunch/families_flourish_background.md`
 
 **File conventions:** label each document's audience in a header blockquote; never mix
 audiences in one file. When a decision fills a placeholder, update every affected file in the
@@ -727,12 +765,12 @@ prompts in this plan are the starting set.
 | Theme and subhead | CFP, keynotes, marketing, design | Fri, Aug 20, 2027 |
 | Current RDR name and officers | CFP, signed materials | Fri, Sep 17, 2027 |
 | Intern/poster call details | Program, signage | Mon, Oct 4, 2027 |
-| Registration free vs. paid | Eventbrite, marketing | Fri, Oct 29, 2027 |
+| Registration price and comp codes (2027: paid) | Eventbrite, marketing | Fri, Oct 29, 2027 |
 
 ### Handoff checklist
 
 - [ ] Write access to the GitHub repo(s) and Pages settings
-- [ ] Copies of git-ignored files: `Archive/`, Champion roster, target lists
+- [ ] Copies of git-ignored files (see Section 11, Data handling)
 - [ ] Owner access to the Microsoft Forms (Champion sign-up, keynote suggestion, CFP, survey)
 - [ ] Eventbrite access (Events)
 - [ ] CSCC Conference Services contact (see venue-details.md)
@@ -788,7 +826,7 @@ closing on a Sunday. Add a **Status** column value (Done, Next, Overdue) as work
 | Mon, Oct 4, 2027 | 19 | Program | Open intern project and student poster call | Data | |
 | TBD (Oct 2027) | ~18 | CFP | Promote at the Summit on Sustainability | Data | |
 | Wed, Oct 27, 2027 | 16 | Planning | RDR Q4 update | Data, RDR | |
-| Fri, Oct 29, 2027 | 15 | Registration | Free vs. paid; email list; registration promo kit | Events, Data, CE | |
+| Fri, Oct 29, 2027 | 15 | Registration | Price and comp codes; email list; registration promo kit | Events, Data, CE | |
 | Mon, Nov 1, 2027 | 15 | CFP | Reminder email and Champion nudge | Data | |
 | Tue, Nov 2, 2027 | 15 | Registration | **Open registration**; website; Champions Ask 4 | Events, CE | |
 | Nov 2027 | ~14 | Planning | Internal team meeting | All | |
@@ -798,8 +836,8 @@ closing on a Sunday. Add a **Status** column value (Done, Next, Overdue) as work
 | Fri, Nov 19, 2027 | 12 | Keynotes | Bios, headshots, Keynotes page | Data, CE | |
 | Fri, Nov 19, 2027 | 12 | Sponsors | Close active recruiting; Ask 3 ends | Data | |
 | Fri, Dec 3, 2027 | 10 | Logistics | Venue confirmations (rooms, parking, catering, AV) | Events | |
-| Fri, Dec 10, 2027 | 9 | CFP | Notify speakers | Data | |
-| Fri, Dec 17, 2027 | 8 | CFP | Acceptances confirmed; waitlist backfill | Data | |
+| Fri, Dec 10, 2027 | 9 | CFP | Notify accepted speakers | Data | |
+| Fri, Dec 17, 2027 | 8 | CFP | Acceptances confirmed; settle alternates; send declines | Data | |
 | Fri, Dec 17, 2027 | 8 | Champions | Facilitator cheat sheet and run-of-show | Data | |
 | Fri, Jan 7, 2028 | 5 | Program | **Agenda final**; intern/poster submissions due | Data | |
 | Fri, Jan 7, 2028 | 5 | Sponsors | Confirm sponsorships; collect logos | Events, Data | |
@@ -871,10 +909,32 @@ holidays. Default offsets from event day:
 | Sponsor intro template | `Champions/Engagements/Sponsors/` | Update tiers |
 | Launch checklist | `Champions/launch_checklist.md` | Reset checkboxes; keep the phases |
 | CFP, tagging model, formats | `Breakouts/` | Update theme, dates, tags |
-| Program grid and venue details | `Logistics-Venue/` | Confirm rooms and times |
+| Program grid and venue details | `Logistics-Venue/` | Confirm rooms and times; Room 420 ran four 45-min sessions in 2027 |
 | Sponsorship brochure | `Sponsors/` | Update tiers and stats |
 | Testimonials one-pager | `Marketing/` | Add 2027 quotes and stats |
 | Design system (palette, logo, icons, brief) | `Design/` | Keep; add theme motif |
 | Website | `docs/` | Copy; update content per Section 11 |
 | PDF builder | `.claude/skills/create-pdf/` | Keep |
 | Historical reference workbook | `Archive/` (local only) | Add 2027 and 2028 rows |
+| CFP recruitment emails (broad, and GIS-focused for COGUG) | `Breakouts/CFP/` | Update dates, theme, link |
+| CFP letterhead PDF build, QR codes, form link | `Breakouts/CFP/` | New form link; regenerate QR codes |
+| CFP promo kit and graphics; Champion request and last-call emails | `Champions/Engagements/CFP/` | Update dates and theme |
+| Session tagging model | `Breakouts/CFP/session-tagging-model-draft.md` | Update tags from the survey |
+| Ways to participate; workshop format | `Breakouts/` | Update formats |
+| Acceptance email template | `Breakouts/acceptance-email.md` | Update dates and reply, headshot, slide deadlines |
+| Decline email template | `Breakouts/decline-email.md` | Update counts and dates |
+| Individual email send page and builder | `Breakouts/Proposals/build_send_page.py` (local only) | Reuse as is |
+| Proposal review sheet (theme match, quality, AI-written likelihood, prior presenter) | `Breakouts/Proposals/` notes CSV (local only) | Copy the columns |
+| Session list and per-session folders (proposal, headshots, slides) | `Breakouts/Sessions/` (local only) | Same structure |
+| Draft agenda (grid plus session details) | `Logistics-Venue/agenda-draft.md` (local only) | Same format |
+| Lunch panel kit (session summary format, meeting notes, promo slide and social graphic) | `Keynotes/Lunch/` | Reuse the format |
+| Speaker bios | `Keynotes/speaker-bios.md` | Replace |
+| Morning keynote research and tracker | `Keynotes/Morning/` (local only) | Unused candidates as a head start |
+| Sponsor outreach leads and owners | `Sponsors/README.md` | Refresh owners |
+| Brochure HTML source and build script | `Sponsors/brochure/` | Update tiers and stats |
+| Theme concept (format) | `Theme/` | Write the 2028 theme in the same format |
+| Social share image source, palette CSS | `Design/og-image/`, `Design/palette.css` | Update for the theme |
+| Past agenda pages; Pages deploy workflow | `docs/agenda-*.html`, `.github/workflows/deploy-pages.yml` | Add a 2027 agenda page |
+| Champion roster and direct-ask list | `Champions/Recruitment/` (local only) | Flag returners |
+| Folder READMEs; dev notes log | Every folder; `reference/dev_notes.md` | Keep READMEs; start a new log |
+| Context and style files | `CLAUDE.md`, `voice-style.md` | Update quick facts first |
