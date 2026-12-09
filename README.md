@@ -10,9 +10,32 @@ Data Day as one of five MORPC signature events which focuses on convening data p
 
 ## Folder structure
 
-The folder represent key areas of focus in the planning process and mirror labels for issues. 
+Each folder covers one area of planning and matches an issue label. Each folder has its own README describing its files.
 
-All relevant materials will be organized in their respective folders. 
+| Folder | What's in it |
+|---|---|
+| [Breakouts/](Breakouts/) | Call for Proposals, presenter emails, session formats |
+| [Keynotes/](Keynotes/) | Morning keynote and lunch panel planning, speaker bios |
+| [Champions/](Champions/) | Champions volunteer program: recruitment and resource kits |
+| [Sponsors/](Sponsors/) | Sponsor outreach and the sponsorship brochure |
+| [Registration/](Registration/) | Registration status and key dates |
+| [Logistics-Venue/](Logistics-Venue/) | Day-of schedule and venue details |
+| [Marketing/](Marketing/) | Promotional content, attendee quotes |
+| [Theme/](Theme/) | The 2027 theme, "Plotting What's Next" |
+| [Design/](Design/) | Colors, logos, icons |
+| [Assets/](Assets/) | MORPC logos and letterhead |
+| [docs/](docs/) | The public website |
+| [reference/](reference/) | Log of repository changes |
+
+Key files at the top level:
+
+| File | What it is |
+|---|---|
+| [voice-style.md](voice-style.md) | Writing style rules for each audience |
+| [PROJECT_PLAN.md](PROJECT_PLAN.md) | Forward plan for the 2028 cycle |
+| `CLAUDE.md` | Background notes for the AI assistant (also a useful project summary) |
+
+Past years' files (`Archive/`) and submitted proposals are kept locally, not on GitHub.
 
 ## Contact
 

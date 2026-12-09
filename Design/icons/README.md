@@ -4,6 +4,11 @@
 line. **16 topic** marks (`topic/`) for the public session topic tags and the program, and
 **11 UI/wayfinding** marks (`ui/`) for the site and signage.
 
+| Folder | What it is |
+|---|---|
+| `topic/` | 16 icons for session topics (e.g. data governance, housing) |
+| `ui/` | 11 icons for the website and signage (e.g. calendar, venue, lunch) |
+
 ## Spec (lock this for any future icons)
 
 | | |

@@ -1,5 +1,13 @@
 # Sponsorship Details
 
+Sponsor outreach and the sponsorship brochure.
+
+| File or folder | What it is |
+|---|---|
+| `DataDay2027_SponsorshipBrochure.pdf` | Sponsorship brochure, ready to send |
+| [DataDay2027_SponsorshipBrochure.md](DataDay2027_SponsorshipBrochure.md) | Brochure text, easy to read and copy |
+| [brochure/](brochure/) | Source files that build the PDF |
+
 ## 2027 outreach
 
 Leads and owners from the Nov 12, 2026 sponsorship meeting (Dave, Amanda, Champion Coordinator).

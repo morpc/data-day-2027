@@ -2,6 +2,11 @@
 
 Data Day 2027 has two plenary slots. Internal/staff use.
 
+| File or folder | What it is |
+|---|---|
+| [Lunch/](Lunch/) | Lunch panel planning, session summary, headshots, graphics |
+| [speaker-bios.md](speaker-bios.md) | Speaker bios |
+
 | Slot | Status | Details |
 |---|---|---|
 | Morning keynote | Speaker TBD | |

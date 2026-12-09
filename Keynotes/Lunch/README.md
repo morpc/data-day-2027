@@ -2,6 +2,13 @@
 
 Working summary of the Data Day 2027 lunch panel. Internal/staff use only.
 
+| File or folder | What it is |
+|---|---|
+| [session-summary-draft.md](session-summary-draft.md) | Public title and description for the panel |
+| [meeting_notes.md](meeting_notes.md) | Notes from panel planning meetings |
+| `Headshots/` | Speaker photos as received |
+| `graphics/` | Promo slide and social graphic (PNG) |
+
 ## Concept
 - **Title:** Does It Work? Will It Last? Evaluating Community Programs. Hook: "Follow one program's path from pilot evaluation to sustained impact." Public copy is in [session-summary-draft.md](session-summary-draft.md) and on the Keynotes page.
 - **Working description:** How to build multi-sector collaborative programs for public good, focusing on community-engaged research and data-driven assessment.
