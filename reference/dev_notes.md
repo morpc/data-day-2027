@@ -1,5 +1,8 @@
 # Dev Notes
 
+## 2026-12-09 15:35 — README timeline through Dec 9
+- Noted the draft schedule and agenda, per-session folders, JR's proposal received, Reece's details pending, folder READMEs, and the 2028 plan refresh. No items checked off.
+
 ## 2026-12-09 15:20 — 2028 project plan refresh
 - Reviewed PROJECT_PLAN.md against the 2027 cycle so far and applied all suggested changes: 16 breakouts and Room 420 as 45-min interactive sessions; paid registration and speaker comp; corrected CFP timing lesson (open ~5 weeks, Oct 26–Nov 30); new lessons (two-wave speaker notices, invited-session fields, description quality, public-repo privacy, registration timing, morning keynote).
 - Data handling and handoff now list every local-only file; folder table mentions READMEs and dev notes.
