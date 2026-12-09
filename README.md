@@ -53,7 +53,7 @@ exact dates as the cycle progresses.
 > **Maintenance note:** After every pull request merges, review this schedule and update
 > task status, dates, and checkboxes to reflect what changed.
 >
-> **Last reviewed:** December 7, 2026.
+> **Last reviewed:** December 9, 2026.
 
 ### Meetings & Planning
 - [ ] Hold recurring internal Data Day team meetings
@@ -66,7 +66,7 @@ exact dates as the cycle progresses.
   - [x] RDR Q3 update — Jul 2026
   - [ ] RDR Q4 update — Oct 2026
   - [ ] RDR Q1 update — Feb 2027
-- [ ] Maintain ongoing planning, documentation, and timeline upkeep
+- [ ] Maintain ongoing planning, documentation, and timeline upkeep — folder READMEs added; [2028 project plan](PROJECT_PLAN.md) refreshed with 2027 lessons (Dec 9, 2026)
 
 ### Logistics and Venue
 - [x] Select a date for the event — **Thu, Feb 18, 2027**
@@ -125,11 +125,11 @@ exact dates as the cycle progresses.
 - [ ] Select sessions
   - [x] Close the call for session proposals _(Nov 30, 2026)_ — 26 proposals; responses in git-ignored `Breakouts/Proposals/`
   - [x] Vet and select sessions _(Dec 4, 2026)_ — 16 sessions locked (14 from the CFP + 2 invited), 4 alternates, 8 declined; decisions in the local `Breakouts/Proposals/` notes CSV
-  - [ ] Confirm/notify selected session speakers _(Dec 2026)_ — [acceptance email](Breakouts/acceptance-email.md) finalized and individual emails sent to the 14 CFP sessions (Dec 7, 2026; replies and headshots due Dec 18); invited presenters (Reece, JR) still need their own emails; [decline email](Breakouts/decline-email.md) drafted for 7 declines (Dec 7, 2026); alternate and decline emails wait until alternates are settled
+  - [ ] Confirm/notify selected session speakers _(Dec 2026)_ — [acceptance email](Breakouts/acceptance-email.md) finalized and individual emails sent to the 14 CFP sessions (Dec 7, 2026; replies and headshots due Dec 18); invited presenters (Reece, JR) still need their own emails (JR's full proposal received Dec 9; Reece's title and description pending); [decline email](Breakouts/decline-email.md) drafted for 7 declines (Dec 7, 2026); alternate and decline emails wait until alternates are settled
 - [ ] Build the agenda and materials
-  - [ ] Finalize the agenda / session schedule _(Jan 2027)_
+  - [ ] Finalize the agenda / session schedule _(Jan 2027)_ — draft schedule and agenda done Dec 9, 2026 (local only: session list in `Breakouts/Sessions/`, `Logistics-Venue/agenda-draft.md`); Room 420 runs four 45-min sessions, tags spread across blocks
   - [ ] Update the website with the agenda _(Jan 2027)_
-  - [ ] Collect session slide decks _(Jan 2027)_
+  - [ ] Collect session slide decks _(Jan 2027)_ — per-session folders with proposals set up in `Breakouts/Sessions/` (local only) for headshots and slides
   - [ ] Design/print brochures _(early Feb 2027)_
   - [ ] Upload slide decks to session laptops _(Feb 2027)_
 
