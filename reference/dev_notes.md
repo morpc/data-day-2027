@@ -1,5 +1,29 @@
 # Dev Notes
 
+## 2026-12-09 14:10 — Per-session folders
+- One local folder per accepted session in `Breakouts/Sessions/` (`<Speaker>_<Short-Title>`), each with `proposal.pdf`. Headshots and slides will be added as they arrive.
+- Proposal PDFs are single pages split from `Data Day 2027 Proposals.pdf`; JR's is his separate submission PDF. `Reece_TBD/` is empty until he sends a proposal.
+- Folder names avoid times and rooms so they survive schedule changes.
+- All of `Breakouts/Sessions/` except its README is git-ignored (contact details, unconfirmed speakers).
+
+## 2026-12-09 13:40 — Draft agenda
+- Added `Logistics-Venue/agenda-draft.md`, following the 2026 agenda draft's layout (time block, then room, then title / description / speakers / facilitator) in Markdown.
+- Opens with an at-a-glance breakout grid: speaker last names, short title, topic tags, and skill level per cell. Built from the draft schedule in the local `sessions.csv`.
+- Each session lists its short description (proposal "Session description"; lunch panel from its session summary draft).
+- Facilitators, morning keynote, and Reece's session are TBD.
+- Git-ignored: the repo is public and the lineup is unconfirmed; declined applicants have not been notified yet.
+
+## 2026-12-09 13:05 — Draft breakout schedule
+- Assigned timeslots and rooms in the local `sessions.csv` for all 16 sessions.
+- Grid: Room 420 runs four 45-min sessions instead of two 90-min workshops (the draft schedule's uniform fallback), since 16 sessions are locked and none was proposed as a workshop.
+- Goal: spread topic tags so every block offers a different mix. GIS and Data Management appear once per block; only one repeat (Data Visualization in Block 3), the minimum with 5 Viz sessions.
+- Room 420 gets the small-group / interactive formats; the Ballroom gets broad draws. Reece kept out of Block 3 (right after his lunch panel); Schuessler (Dayton) kept out of Block 1.
+
+## 2026-12-09 12:10 — Accepted sessions list
+- Added `Breakouts/Sessions/sessions.csv` with the 16 locked sessions, including topic tags (14 CFP + 2 invited: JR Diaz-Hernandez in full, Jason Reece as a placeholder). Timeslot, room, and notes left blank for scheduling.
+- JR's invited proposal added to the local `proposals.md` (page 27) and the selection sheet, so the build picks it up like the CFP rows.
+- Git-ignored because it holds submitter emails and the repo is public. Built from the selection sheet and `proposals.md` in `Breakouts/Proposals/`.
+
 ## 2026-12-09 11:53 — Folder READMEs for navigation
 - Added a short README with a file table to every top-level folder and their subfolders, so non-technical staff can find materials on GitHub.
 - Existing READMEs kept as-is; a file table was added under their intro.
