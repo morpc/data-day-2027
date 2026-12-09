@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-09 14:10 — Per-session folders
+- One local folder per accepted session in `Breakouts/Sessions/` (`<Speaker>_<Short-Title>`), each with `proposal.pdf`. Headshots and slides will be added as they arrive.
+- Proposal PDFs are single pages split from `Data Day 2027 Proposals.pdf`; JR's is his separate submission PDF. `Reece_TBD/` is empty until he sends a proposal.
+- Folder names avoid times and rooms so they survive schedule changes.
+- All of `Breakouts/Sessions/` except its README is git-ignored (contact details, unconfirmed speakers).
+
 ## 2026-12-09 13:40 — Draft agenda
 - Added `Logistics-Venue/agenda-draft.md`, following the 2026 agenda draft's layout (time block, then room, then title / description / speakers / facilitator) in Markdown.
 - Opens with an at-a-glance breakout grid: speaker last names, short title, topic tags, and skill level per cell. Built from the draft schedule in the local `sessions.csv`.

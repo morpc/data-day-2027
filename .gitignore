@@ -3,5 +3,6 @@ Archive/
 Champions/Recruitment/champions-roster.csv
 Champions/Recruitment/direct-ask-target-list.md
 Keynotes/Lunch/families_flourish_background.md
-Breakouts/Sessions/sessions.csv
+Breakouts/Sessions/*
+!Breakouts/Sessions/README.md
 Logistics-Venue/agenda-draft.md
