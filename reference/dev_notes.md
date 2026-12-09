@@ -1,5 +1,8 @@
 # Dev Notes
 
+## 2026-12-09 13:16 — Ignore agenda draft PDF
+- Local agenda PDF lists presenter names; kept out of the public repo like its Markdown source.
+
 ## 2026-12-09 15:35 — README timeline through Dec 9
 - Noted the draft schedule and agenda, per-session folders, JR's proposal received, Reece's details pending, folder READMEs, and the 2028 plan refresh. No items checked off.
 
