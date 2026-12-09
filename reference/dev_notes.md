@@ -1,5 +1,9 @@
 # Dev Notes
 
+## 2026-12-09 12:10 — Accepted sessions list
+- Added `Breakouts/Sessions/sessions.csv` with the 16 locked sessions (14 CFP + JR and Jason Reece as placeholders). Timeslot, room, and notes left blank for scheduling.
+- Git-ignored because it holds submitter emails and the repo is public. Built from the selection sheet and `proposals.md` in `Breakouts/Proposals/`.
+
 ## 2026-12-09 11:53 — Folder READMEs for navigation
 - Added a short README with a file table to every top-level folder and their subfolders, so non-technical staff can find materials on GitHub.
 - Existing READMEs kept as-is; a file table was added under their intro.
