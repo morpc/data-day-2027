@@ -1,5 +1,12 @@
 # Dev Notes
 
+## 2026-12-09 13:40 — Draft agenda
+- Added `Logistics-Venue/agenda-draft.md`, following the 2026 agenda draft's layout (time block, then room, then title / description / speakers / facilitator) in Markdown.
+- Opens with an at-a-glance breakout grid: speaker last names, short title, topic tags, and skill level per cell. Built from the draft schedule in the local `sessions.csv`.
+- Each session lists its short description (proposal "Session description"; lunch panel from its session summary draft).
+- Facilitators, morning keynote, and Reece's session are TBD.
+- Git-ignored: the repo is public and the lineup is unconfirmed; declined applicants have not been notified yet.
+
 ## 2026-12-09 13:05 — Draft breakout schedule
 - Assigned timeslots and rooms in the local `sessions.csv` for all 16 sessions.
 - Grid: Room 420 runs four 45-min sessions instead of two 90-min workshops (the draft schedule's uniform fallback), since 16 sessions are locked and none was proposed as a workshop.
