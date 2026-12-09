@@ -1,5 +1,9 @@
 # Dev Notes
 
+## 2026-12-09 14:40 — Morning keynote research kept local
+- Candidate research and the scoring tracker (researched Oct 16, 2026) live in a git-ignored `Keynotes/Morning/` folder; the Keynotes README points to it.
+- Kept off the public repo because it scores named people as possible speakers.
+
 ## 2026-12-09 14:10 — Per-session folders
 - One local folder per accepted session in `Breakouts/Sessions/` (`<Speaker>_<Short-Title>`), each with `proposal.pdf`. Headshots and slides will be added as they arrive.
 - Proposal PDFs are single pages split from `Data Day 2027 Proposals.pdf`; JR's is his separate submission PDF. `Reece_TBD/` is empty until he sends a proposal.
