@@ -1,5 +1,11 @@
 # Dev Notes
 
+## 2026-12-09 13:05 — Draft breakout schedule
+- Assigned timeslots and rooms in the local `sessions.csv` for all 16 sessions.
+- Grid: Room 420 runs four 45-min sessions instead of two 90-min workshops (the draft schedule's uniform fallback), since 16 sessions are locked and none was proposed as a workshop.
+- Goal: spread topic tags so every block offers a different mix. GIS and Data Management appear once per block; only one repeat (Data Visualization in Block 3), the minimum with 5 Viz sessions.
+- Room 420 gets the small-group / interactive formats; the Ballroom gets broad draws. Reece kept out of Block 3 (right after his lunch panel); Schuessler (Dayton) kept out of Block 1.
+
 ## 2026-12-09 12:10 — Accepted sessions list
 - Added `Breakouts/Sessions/sessions.csv` with the 16 locked sessions, including topic tags (14 CFP + 2 invited: JR Diaz-Hernandez in full, Jason Reece as a placeholder). Timeslot, room, and notes left blank for scheduling.
 - JR's invited proposal added to the local `proposals.md` (page 27) and the selection sheet, so the build picks it up like the CFP rows.
