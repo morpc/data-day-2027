@@ -4,7 +4,7 @@ ALL MATERIAL IN THIS REPOSITORY IS FOR MORPC STAFF PLANNING PURPOSES ONLY. DATES
 
 ## Introduction
 
-Data Day as one of five MORPC signature events which focuses on convening data practitioners, data analysts, and data users from across the region. The event is a single data conference style event with 200+ attendees, 2 keynote sessions, and 16 breakouts sessions, along with ample time for networking and socializing. See more information at https://www.morpc.org/event/dataday
+Data Day as one of four MORPC signature events which focuses on convening data practitioners, data analysts, and data users from across the region. The event is a single data conference style event with 200+ attendees, 2 keynote sessions, and 16 breakouts sessions, along with ample time for networking and socializing. See more information at https://www.morpc.org/event/dataday
 
 [This repository](https://github.com/jinskeep-morpc/data-day-2027) is used to plan for Data Day 2027 and store documents and data about the event. 
 
