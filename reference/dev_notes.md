@@ -1,12 +1,15 @@
 # Dev Notes
 
+## 2026-12-10 11:37 — Dev notes timestamp fix
+- Two Dec 9 entries had estimated times (15:20, 15:35) that postdated the newer 13:16 entry; set them to their commit times (13:03, 13:05) so the newest-first order reads correctly.
+
 ## 2026-12-09 13:16 — Ignore agenda draft PDF
 - Local agenda PDF lists presenter names; kept out of the public repo like its Markdown source.
 
-## 2026-12-09 15:35 — README timeline through Dec 9
+## 2026-12-09 13:05 — README timeline through Dec 9
 - Noted the draft schedule and agenda, per-session folders, JR's proposal received, Reece's details pending, folder READMEs, and the 2028 plan refresh. No items checked off.
 
-## 2026-12-09 15:20 — 2028 project plan refresh
+## 2026-12-09 13:03 — 2028 project plan refresh
 - Reviewed PROJECT_PLAN.md against the 2027 cycle so far and applied all suggested changes: 16 breakouts and Room 420 as 45-min interactive sessions; paid registration and speaker comp; corrected CFP timing lesson (open ~5 weeks, Oct 26–Nov 30); new lessons (two-wave speaker notices, invited-session fields, description quality, public-repo privacy, registration timing, morning keynote).
 - Data handling and handoff now list every local-only file; folder table mentions READMEs and dev notes.
 - Assets not built yet (Champion tracker, registration promo kit, run-of-show, cheat sheet) marked "build in 2027"; Appendix C gained 22 assets.
